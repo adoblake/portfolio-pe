@@ -16,7 +16,7 @@ The Instagram motion reference informs restrained motion, not a replacement of t
 Four large Only In Naples illustration SVGs were exported as visually equivalent 720 × 1152 embedded-WebP SVG previews for reliable GitHub upload. Their file paths remain unchanged. The original full-vector designs remain in the archived Round 31.7 ZIP if needed for future print-quality work.
 
 ## Images
-Pages load WebP versions of raster images (same path, `.webp`); keep the original PNG/JPG beside each one as the source. The sharing image is `assets/brand/share-card.png` (1200 × 630).
+Pages load WebP versions of raster images (same path, `.webp`); keep the original PNG/JPG beside each one as the source. Phalinx screenshots come from https://phalinx.space/ at 1440 px wide, reduced motion, with the hosting badge hidden; recapture them when that site changes. The sharing image is `assets/brand/share-card.png` (1200 × 630).
 
 ## Review requirements
 Translation packs cover English, Spanish, French, Simplified Chinese, and Japanese. Native-speaker copy review and actual desktop/mobile visual QA are still recommended before public publication.
@@ -25,6 +25,6 @@ Translation packs cover English, Spanish, French, Simplified Chinese, and Japane
 
 Use the established portfolio components before introducing a new layout. 2DAY is the reference for product case studies: a `.app-case` section with `.case-copy` (eyebrow, serif heading, concise paragraph, and `.case-actions`) followed by `.app-showcase` (one linked `.app-proof` screenshot and `.app-proof-notes` with an eyebrow, serif subheading, and concise feature list). Bucketlist uses this same component. Supporting screenshots belong in the existing project dialog behind “More,” rather than a separate full-width gallery.
 
-Keep the shared serif/sans typography, theme tokens, border radii, spacing, button hierarchy, title casing, responsive breakpoints, scroll reveals, and reduced-motion behavior. Reuse the existing Selected Work card pattern for new projects. Web-strategy projects without app screens (Phalinx, which replaced Society 5ive as card 03) use a CSS miniature of the live site inside `.project-visual` plus a three-card `.simple-case` bento: what it's for, what it can do, how it was built. Describe strategy, not tools. Do not create project-specific layout overrides when the shared component covers the need.
+Keep the shared serif/sans typography, theme tokens, border radii, spacing, button hierarchy, title casing, responsive breakpoints, scroll reveals, and reduced-motion behavior. Reuse the existing Selected Work card pattern for new projects. Web-strategy projects without app screens (Phalinx, which replaced Society 5ive as card 03) use a screenshot of the live site as the card preview, linked to that site like 2DAY and Bucketlist, plus a three-card `.simple-case` bento: what it's for, what it can do, how it was built. Describe strategy, not tools. Do not create project-specific layout overrides when the shared component covers the need.
 
 Before handoff, compare the new section with 2DAY at desktop, tablet, and phone widths in both themes. Check all five languages, live links, project dialog, keyboard access, image loading, and horizontal overflow. Document any intentional departure from the established layout; do not silently introduce one.

@@ -120,10 +120,11 @@
     },
     phalinx: {
       title:'Phalinx', label:'Web Strategy · Brand + Web Studio',
-      intro:"The website for Phalinx, a brand identity and web design studio. It turns a creative service into something a small business can understand, price, and start on its own.",
+      intro:"The website for Phalinx, my brand identity and web design studio. It turns a creative service into something a business owner can understand, price, and start on their own.",
       role:'Designer / Front-end builder',status:'Live site',focus:'Service packaging, pricing clarity, inquiry flow',
-      points:["Define the offer first: three fixed-scope packages with starting prices, so the page can sell something specific.", "Order every section around the buyer’s questions: what you do, proof, cost, how to pay, and what happens next.", "Lower the barrier to starting: milestone payments, a returning-client credit, and an inquiry form that asks for budget and timing up front."],
-      pictures:['assets/phalinx/phalinx-home.webp'],links:[['Visit Phalinx','https://phalinx.space/']]
+      points:["Lead with a clear offer: three packages with defined deliverables and starting prices, so the page sells something specific.", "Order every section around the buyer’s questions: proof, what you offer, what it costs, how to pay, and what happens next.", "Lower the barrier to starting: milestone payments, a returning-client credit, and an inquiry form that asks for budget and timing up front."],
+      pictures:['assets/phalinx/phalinx-home.webp','assets/phalinx/phalinx-work.webp','assets/phalinx/phalinx-packages.webp','assets/phalinx/phalinx-payments.webp','assets/phalinx/phalinx-home-dark.webp'],
+      links:[['Visit Phalinx','https://phalinx.space/'],['See the pricing','https://phalinx.space/#packages']]
     },
     bucketlist: {
       title:'Bucketlist',label:'Design Engineering · Basketball Community',
@@ -227,11 +228,7 @@
     data.links.forEach(([label,url])=>{const a=document.createElement('a');a.className='button button-ghost';a.textContent=translate(label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);});
     openDialog(dialog);
   };
-  $$('[data-modal-open]').forEach(el=>el.addEventListener('click',()=>{
-    // A mouse-only preview cannot take focus: hand it to the card's real button so closing returns there.
-    if(!el.matches('button,a')) $('button[data-modal-open]',el.closest('.project-card')||document)?.focus({preventScroll:true});
-    renderProject(el.dataset.modalOpen);
-  }));
+  $$('[data-modal-open]').forEach(el=>el.addEventListener('click',()=>renderProject(el.dataset.modalOpen)));
   $('#modalExamplesToggle')?.addEventListener('click',()=>{
     const list=$('#projectModalExamples'), now=!list.classList.contains('is-open');
     list.classList.toggle('is-open',now);list.setAttribute('aria-hidden',String(!now));

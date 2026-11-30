@@ -1,6 +1,6 @@
 # Adonnis Blake — Design Engineer Portfolio
 
-A static portfolio showing design-engineering work: two live apps (2DAY and Bucketlist), plus brand and web projects, with case studies, light/dark theming, and five-language support.
+A static portfolio showing design-engineering work: two live apps (2DAY and Bucketlist), the live Phalinx studio site (https://phalinx.space/), plus brand projects, with case studies, light/dark theming, and five-language support.
 
 <!-- Add your live URL here, e.g. **Live site:** https://adoblake.github.io/portfolio-pe/ -->
 
