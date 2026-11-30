@@ -77,6 +77,12 @@ const tags = ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'
       assert(!await page.locator('main').evaluate(e=>e.inert));
     }
   }
+  // Mouse-only project preview: closing its dialog returns focus to the card's real button.
+  await page.goto(`${base}/index.html`);
+  await page.locator('.visual-phalinx').click();
+  assert(await page.locator('#projectModal').evaluate(e=>e.contains(document.activeElement)), 'Preview opens dialog');
+  await page.keyboard.press('Escape');
+  assert(await page.locator('.project-card button[data-modal-open="phalinx"]').evaluate(e=>e===document.activeElement), 'Preview focus return');
   assert.deepEqual(errors,[]);
   if (process.env.A11Y_RESULTS) fs.writeFileSync(process.env.A11Y_RESULTS, JSON.stringify(results,null,2));
   console.log(`PASS: ${results.length} axe states; both pages, 320/1440px, both themes, five languages, skip links, menus, all dialogs, focus/keyboard isolation, and form validation. No automated violations.`);

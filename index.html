@@ -10,12 +10,20 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <meta content="Adonnis Blake — Design Engineer" property="og:title"/>
 <meta content="I design interfaces and build them: live apps, accessible front-end, and changes tested in the real product." property="og:description"/>
 <meta content="website" property="og:type"/>
+<link href="https://adoblake.github.io/portfolio-pe/" rel="canonical"/>
+<meta content="https://adoblake.github.io/portfolio-pe/" property="og:url"/>
+<meta content="Adonnis Blake" property="og:site_name"/>
+<meta content="https://adoblake.github.io/portfolio-pe/assets/brand/share-card.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Adonnis Blake, design engineer: I design interfaces and build them." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
 <link href="assets/brand/adonnis-brand-icon.png" rel="icon" type="image/png"/>
 <link href="assets/brand/adonnis-brand-icon.png" rel="apple-touch-icon"/>
-<link as="image" href="assets/profile/adonnis-portrait.jpg" rel="preload"/>
-<link href="styles.css?v=1c3d6984ef" rel="stylesheet"/><link href="interaction.css?v=c7dfd8cf5f" rel="stylesheet"/><link href="navigation.css?v=df268bb4ef" rel="stylesheet"/><link href="work-showcase.css?v=73d6e37c05" rel="stylesheet"/><link href="scroll-story.css?v=0881466326" rel="stylesheet"/>
+<link as="image" fetchpriority="high" href="assets/profile/adonnis-portrait.webp" rel="preload" type="image/webp"/>
+<link href="styles.css?v=1c3d6984ef" rel="stylesheet"/><link href="interaction.css?v=6707f827b4" rel="stylesheet"/><link href="navigation.css?v=df268bb4ef" rel="stylesheet"/><link href="work-showcase.css?v=6143f2ae5f" rel="stylesheet"/><link href="scroll-story.css?v=0881466326" rel="stylesheet"/>
 <link href="theme-contrast.css?v=f7cd2ef5aa" rel="stylesheet"/><link href="studio-polish.css?v=4f4edba51f" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adonnis Blake","jobTitle":"Design Engineer","sameAs":["https://github.com/adoblake"],"email":"mailto:adoblake@gmail.com"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adonnis Blake","jobTitle":"Design Engineer","url":"https://adoblake.github.io/portfolio-pe/","image":"https://adoblake.github.io/portfolio-pe/assets/profile/adonnis-portrait.jpg","sameAs":["https://github.com/adoblake"],"email":"mailto:adoblake@gmail.com"}</script>
 <style>
 .stack-strip dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0 0}
 .stack-strip dl>div{padding:1rem;border:1px solid color-mix(in srgb,currentColor 18%,transparent);border-radius:12px}
@@ -33,59 +41,59 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <span class="brand-mark"><img alt="" src="assets/brand/adonnis-brand-icon.png"/></span>
 <span class="brand-copy"><strong>Adonnis Blake</strong><small data-i18n="Design Engineer · UI · Front-end">Design Engineer · UI · Front-end</small></span>
 </a>
-<nav aria-label="Primary navigation" class="site-nav">
+<nav data-i18n-aria-label="Primary navigation" aria-label="Primary navigation" class="site-nav">
 <a data-i18n="Work" href="#work">Work</a>
 <a data-i18n="Method" href="#method">Method</a>
 <a data-i18n="About" href="about.html">About</a>
 <a data-i18n="Contact" href="#contact">Contact</a>
 <button class="theme-toggle" data-i18n="Dark" data-theme-toggle="" type="button">Dark</button>
-<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark nav-project-button" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark nav-project-button" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé">Résumé</a>
 </nav>
 <button aria-controls="mobileNav" aria-expanded="false" class="menu-button" data-i18n="Menu" type="button">Menu</button>
 </header>
-<nav aria-label="Mobile navigation" class="mobile-nav" hidden id="mobileNav">
+<nav data-i18n-aria-label="Mobile navigation" aria-label="Mobile navigation" class="mobile-nav" hidden id="mobileNav">
 <a data-i18n="Work" href="#work">Work</a>
 <a data-i18n="Method" href="#method">Method</a>
 <a data-i18n="About" href="about.html">About</a>
 <a data-i18n="Contact" href="#contact">Contact</a>
 <button class="theme-toggle" data-i18n="Dark" data-theme-toggle="" type="button">Dark</button>
-<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé">Résumé</a>
 </nav>
 <main id="top">
-<section aria-label="Portfolio introduction" class="hero apple-hero">
+<section data-i18n-aria-label="Portfolio introduction" aria-label="Portfolio introduction" class="hero apple-hero">
 <div class="hero-copy" data-reveal="">
-<p class="eyebrow">Design Engineer · Open to roles</p>
-<h1>I design interfaces and build them.</h1>
+<p class="eyebrow" data-i18n="Design Engineer · Open to roles">Design Engineer · Open to roles</p>
+<h1 data-i18n="I design interfaces and build them.">I design interfaces and build them.</h1>
 <p class="lead" data-i18n="I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.">I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.</p>
-<div class="hero-actions"><a class="button button-dark" href="#work">View live work</a> <a class="button button-ghost" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a> <a class="button button-ghost" href="https://github.com/adoblake" target="_blank" rel="noopener">GitHub</a></div>
+<div class="hero-actions"><a class="button button-dark" href="#work" data-i18n="View live work">View live work</a> <a class="button button-ghost" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé (PDF)">Résumé (PDF)</a> <a class="button button-ghost" href="https://github.com/adoblake" target="_blank" rel="noopener">GitHub</a></div>
 </div>
-<aside aria-label="Portfolio summary card" class="hero-product" data-reveal="">
+<aside data-i18n-aria-label="Portfolio summary card" aria-label="Portfolio summary card" class="hero-product" data-reveal="">
 <div class="hero-device">
-<img alt="Portrait of Adonnis Blake" data-hero-parallax="" src="assets/profile/adonnis-portrait.jpg"/>
+<img alt="Portrait of Adonnis Blake" data-hero-parallax="" src="assets/profile/adonnis-portrait.webp"/>
 <div class="device-overlay">
 <span>AB</span>
-<p>Design Engineer · UI · Front-end · Live testing</p>
+<p data-i18n="Design Engineer · UI · Front-end · Live testing">Design Engineer · UI · Front-end · Live testing</p>
 </div>
 </div>
 </aside>
 </section>
 <section aria-labelledby="stack-title" class="section stack-strip">
-<p class="eyebrow" id="stack-title">Stack &amp; practices</p>
+<p class="eyebrow" id="stack-title" data-i18n="Stack &amp; practices">Stack &amp; practices</p>
 <!-- Add Figma, React, TypeScript, etc. here ONLY if you can discuss them in an interview. -->
 <dl>
-<div><dt>Front-end</dt><dd>HTML · CSS · JavaScript</dd></div>
-<div><dt>Design</dt><dd>UI/UX · Concept art · Brand identity · Layout systems</dd></div>
-<div><dt>Quality</dt><dd>Accessibility (contrast, keyboard, reduced motion) · Responsive layouts · Light/dark theming · Automated checks (Python, Node)</dd></div>
-<div><dt>Workflow</dt><dd>GitHub · GitHub Actions · Claude · Live testing</dd></div>
+<div><dt data-i18n="Front-end">Front-end</dt><dd>HTML · CSS · JavaScript</dd></div>
+<div><dt data-i18n="Design">Design</dt><dd data-i18n="UI/UX · Concept art · Brand identity · Layout systems">UI/UX · Concept art · Brand identity · Layout systems</dd></div>
+<div><dt data-i18n="Quality">Quality</dt><dd data-i18n="Accessibility (contrast, keyboard, reduced motion) · Responsive layouts · Light/dark theming · Automated checks (Python, Node)">Accessibility (contrast, keyboard, reduced motion) · Responsive layouts · Light/dark theming · Automated checks (Python, Node)</dd></div>
+<div><dt data-i18n="Workflow">Workflow</dt><dd data-i18n="GitHub · GitHub Actions · Claude · Live testing">GitHub · GitHub Actions · Claude · Live testing</dd></div>
 </dl>
 </section>
 <section aria-labelledby="quick-read-title" class="section quick-read">
 <div class="section-head compact" data-reveal="">
 <p class="eyebrow" data-i18n="The quick read">The quick read</p>
-<h2 data-i18n="A product engineer built on a creative foundation." id="quick-read-title">A product engineer built on a creative foundation.</h2>
+<h2 data-i18n="A design engineer built on a creative foundation." id="quick-read-title">A design engineer built on a creative foundation.</h2>
 <p data-i18n="I learned to communicate through images, stories, and interfaces before I wrote product code. That perspective shapes how I read tickets, map user journeys, work with AI, and test what people actually experience.">I learned to communicate through images, stories, and interfaces before I wrote product code. That perspective shapes how I read tickets, map user journeys, work with AI, and test what people actually experience.</p>
 </div>
-<div role="group" aria-label="Core creative lanes" class="feature-strip quick-lanes" data-reveal="">
+<div role="group" data-i18n-aria-label="Core creative lanes" aria-label="Core creative lanes" class="feature-strip quick-lanes" data-reveal="">
 <article><span>01</span><h3 data-i18n="Product engineering">Product engineering</h3><p data-i18n="Turning real tickets into product fixes, working behavior, and testable improvements.">Turning real tickets into product fixes, working behavior, and testable improvements.</p></article>
 <article><span>02</span><h3 data-i18n="Art + design thinking">Art + design thinking</h3><p data-i18n="Concept art, comics, and UX trained me to see the whole journey — not just a screen or line of code.">Concept art, comics, and UX trained me to see the whole journey — not just a screen or line of code.</p></article>
 <article><span>03</span><h3 data-i18n="AI-assisted solving">AI-assisted solving</h3><p data-i18n="Using Claude as a build partner to reason through code, edge cases, and solution paths.">Using Claude as a build partner to reason through code, edge cases, and solution paths.</p></article>
@@ -112,16 +120,16 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <div class="section-head compact" data-reveal="">
 <p class="eyebrow" data-i18n="Product engineering workflow">Product engineering workflow</p>
 <h2 data-i18n="From ticket to tested behavior." id="skill-update-title">From ticket to tested behavior.</h2>
-<p>This is the loop I follow on every build: understand the ticket, reason through options (with Claude where it helps), make the smallest safe change, test the behavior live, then document what changed. The proof is in the repos: this site’s own repo runs automated checks for color contrast, broken links, and translation coverage.</p><p class="evidence-links"><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-theme-contrast.py" target="_blank" rel="noopener">Contrast check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-2day-links.js" target="_blank" rel="noopener">Link check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-site.py" target="_blank" rel="noopener">Site check</a></p>
+<p data-i18n="This is the loop I follow on every build: understand the ticket, reason through options (with Claude where it helps), make the smallest safe change, test the behavior live, then document what changed. The proof is in the repos: this site’s own repo runs automated checks for color contrast, broken links, and translation coverage.">This is the loop I follow on every build: understand the ticket, reason through options (with Claude where it helps), make the smallest safe change, test the behavior live, then document what changed. The proof is in the repos: this site’s own repo runs automated checks for color contrast, broken links, and translation coverage.</p><p class="evidence-links"><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-theme-contrast.py" target="_blank" rel="noopener" data-i18n="Contrast check">Contrast check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-2day-links.js" target="_blank" rel="noopener" data-i18n="Link check">Link check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-site.py" target="_blank" rel="noopener" data-i18n="Site check">Site check</a></p>
 </div>
 <div class="engineering-workflow" data-reveal="">
-<div role="group" aria-label="Product engineering workflow preview" aria-live="off" class="workflow-visual" data-workflow-scroll="">
+<div role="group" data-i18n-aria-label="Product engineering workflow preview" aria-label="Product engineering workflow preview" aria-live="off" class="workflow-visual" data-workflow-scroll="">
 <div class="workflow-window">
 <div class="workflow-window-top">
 <span></span><span></span><span></span>
 <p data-i18n="AI-assisted product loop">AI-assisted product loop</p>
 </div>
-<ol aria-label="Product engineering workflow steps" class="workflow-code-lines">
+<ol data-i18n-aria-label="Product engineering workflow steps" aria-label="Product engineering workflow steps" class="workflow-code-lines">
 <li class="is-current" data-workflow-step="1"><b>01</b><span data-i18n="Read ticket">Read ticket</span></li>
 <li data-workflow-step="2"><b>02</b><span data-i18n="Map possible fixes">Map possible fixes</span></li>
 <li data-workflow-step="3"><b>03</b><span data-i18n="Build safe change">Build safe change</span></li>
@@ -130,7 +138,7 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 </ol>
 </div>
 </div>
-<div role="group" aria-label="Product engineering focus areas" class="workflow-accordion">
+<div role="group" data-i18n-aria-label="Product engineering focus areas" aria-label="Product engineering focus areas" class="workflow-accordion">
 <details class="workflow-tab is-current" data-step="1" open="">
 <summary><span>01</span><strong data-i18n="GitHub ticket">GitHub ticket</strong></summary>
 <div class="workflow-tab-body">
@@ -177,23 +185,23 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <section aria-labelledby="selected-work-title" class="section work-section" id="work" tabindex="-1">
 <div class="section-head compact" data-reveal="">
 <p class="eyebrow" data-i18n="Selected work">Selected work</p>
-<h2 id="selected-work-title">Two live apps, two design projects.</h2>
-<p>The apps lead: designed, built, and tested live. Brand and web work follows.</p>
+<h2 id="selected-work-title" data-i18n="Two live apps, two design projects.">Two live apps, two design projects.</h2>
+<p data-i18n="The apps lead: designed, built, and tested live. Brand and web work follows.">The apps lead: designed, built, and tested live. Brand and web work follows.</p>
 </div>
-<div role="group" aria-label="Project filters" class="filter-row" data-reveal="">
+<div role="group" data-i18n-aria-label="Project filters" aria-label="Project filters" class="filter-row" data-reveal="">
 <button class="filter active" data-filter="all" data-i18n="All" type="button">All</button>
 <button class="filter" data-filter="product" data-i18n="Product" type="button">Product</button>
 <button class="filter" data-filter="brand" data-i18n="Brand" type="button">Brand</button>
 <button class="filter" data-filter="web" data-i18n="Web" type="button">Web</button>
 </div>
-<div role="group" aria-label="Selected projects" class="work-grid">
+<div role="group" data-i18n-aria-label="Selected projects" aria-label="Selected projects" class="work-grid">
 <article class="project-card" data-category="product" data-modal="twoday" data-reveal="">
 <a class="project-visual has-image visual-twoday" href="https://adoblake.github.io/2DAY-APP/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="01 — Try live 2DAY app" aria-label="01 — Try live 2DAY app">
 <span aria-hidden="true" class="project-number">01</span>
-<img alt="2DAY Apps actual home layout preview" loading="lazy" src="assets/2day/2day-home-v12-1.png"/>
+<img alt="2DAY Apps actual home layout preview" loading="lazy" src="assets/2day/2day-home-v12-1.webp"/>
 </a>
 <div class="project-info">
-<p>Design Engineering · Built and tested live</p>
+<p data-i18n="Design Engineering · Built and tested live">Design Engineering · Built and tested live</p>
 <h3>2DAY Apps Journey</h3>
 <span data-i18n="Meal planning, daily follow-through, and editable calendar links — with a clear Home/Day flow and the latest Rising Bars identity.">Meal planning, daily follow-through, and editable calendar links — with a clear Home/Day flow and the latest Rising Bars identity.</span>
 <div class="card-actions">
@@ -205,14 +213,14 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <article class="project-card" data-category="product" data-modal="bucketlist" data-reveal="">
 <a class="project-visual has-image visual-bucketlist" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="02 — Try Bucketlist" aria-label="02 — Try Bucketlist">
 <span aria-hidden="true" class="project-number">02</span>
-<img alt="Bucketlist game-plan screen showing the next basketball run at Encanto Park" loading="lazy" src="assets/bucketlist/game-plan-dark.png"/>
+<img alt="Bucketlist game-plan screen showing the next basketball run at Encanto Park" loading="lazy" src="assets/bucketlist/game-plan-dark.webp"/>
 </a>
 <div class="project-info">
-<p data-i18n="Product Engineering · Basketball Community">Product Engineering · Basketball Community</p>
+<p data-i18n="Design Engineering · Basketball Community">Design Engineering · Basketball Community</p>
 <h3>Bucketlist</h3>
 <span data-i18n="Find an Arizona court, join a scheduled game, and coordinate your next run — from game plan to team chat.">Find an Arizona court, join a scheduled game, and coordinate your next run — from game plan to team chat.</span>
 <div class="card-actions">
-<a class="text-button" data-i18n="Try BUCKETLIST" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try BUCKETLIST</a>
+<a class="text-button" data-i18n="Try Bucketlist" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try Bucketlist</a>
 <button class="text-button" data-i18n="View case study" data-modal-open="bucketlist" type="button">View case study</button>
 </div>
 </div>
@@ -237,13 +245,13 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 </div>
 </article>
 <article class="project-card" data-category="brand" data-modal="neighbors" data-reveal="">
-<button data-i18n-aria-label="04 — View Neighbors Bar image" aria-label="04 — View Neighbors Bar image" class="project-visual has-image visual-neighbor" data-caption="Neighbors Bar — custom wordmark exploration" data-image="assets/neighbors/neighbors-wordmark.png" type="button">
+<button data-i18n-aria-label="04 — View Neighbors Bar image" aria-label="04 — View Neighbors Bar image" class="project-visual has-image visual-neighbor" data-caption="Neighbors Bar — custom wordmark exploration" data-image="assets/neighbors/neighbors-wordmark.webp" type="button">
 <span aria-hidden="true" class="project-number">04</span>
 <div aria-hidden="true" class="neighbor-preview">
-<img alt="" class="neighbor-wordmark" loading="lazy" src="assets/neighbors/neighbors-wordmark.png"/>
+<img alt="" class="neighbor-wordmark" loading="lazy" src="assets/neighbors/neighbors-wordmark.webp"/>
 <div class="neighbor-preview-strip">
-<img alt="" loading="lazy" src="assets/neighbors/neighbors-wall-close.jpg"/>
-<img alt="" loading="lazy" src="assets/neighbors/neighbors-building.jpg"/>
+<img alt="" loading="lazy" src="assets/neighbors/neighbors-wall-close.webp"/>
+<img alt="" loading="lazy" src="assets/neighbors/neighbors-building.webp"/>
 </div>
 </div>
 </button>
@@ -261,20 +269,20 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 </section>
 <section aria-labelledby="twoday-title" class="section product-section split-case app-case" id="twoday-case">
 <div class="case-copy" data-reveal="">
-<p class="eyebrow" data-i18n="Featured case / Product Engineering">Featured case / Product Engineering</p>
+<p class="eyebrow" data-i18n="Featured case / Design Engineering">Featured case / Design Engineering</p>
 <h2 data-i18n="2DAY shows the shift from design thinking to product engineering." id="twoday-title">2DAY shows the shift from design thinking to product engineering.</h2>
 <p data-i18n="2DAY is still a product build journey, but the focus now sits closer to product engineering: translate the user goal, shape the logic, use AI assistance to accelerate the build, test the working version, and keep the interface simple enough that the next action is obvious.">2DAY is still a product build journey, but the focus now sits closer to product engineering: translate the user goal, shape the logic, use AI assistance to accelerate the build, test the working version, and keep the interface simple enough that the next action is obvious.</p>
-<p class="case-facts"><strong>Role:</strong> Design, front-end build, and live testing. <strong>Status:</strong> Live on GitHub Pages. <strong>Source:</strong> <a href="https://github.com/adoblake/2DAY-APP" target="_blank" rel="noopener">GitHub repo</a>.</p>
+<p class="case-facts"><strong data-i18n="Role:">Role:</strong> <span data-i18n="Design, front-end build, and live testing.">Design, front-end build, and live testing.</span> <strong data-i18n="Status:">Status:</strong> <span data-i18n="Live on GitHub Pages.">Live on GitHub Pages.</span> <strong data-i18n="Source:">Source:</strong> <a href="https://github.com/adoblake/2DAY-APP" target="_blank" rel="noopener" data-i18n="GitHub repo">GitHub repo</a>.</p>
 <!-- TODO: add "Key decision" (what you chose, what you rejected, why) and "Result" (a real number or what you would measure next) -->
 <div class="case-actions">
 <a class="button button-dark" data-i18n="Try live 2DAY app" href="https://adoblake.github.io/2DAY-APP/" rel="noopener noreferrer" target="_blank">Try live 2DAY app</a>
 <button class="button button-ghost" data-i18n="View case study" data-modal-open="twoday" type="button">View case study</button>
-<button class="button button-ghost" data-inquiry-open="" type="button">Get in touch</button>
+<button class="button button-ghost" data-inquiry-open="" type="button" data-i18n="Get in touch">Get in touch</button>
 </div>
 </div>
 <div class="app-showcase" data-reveal="">
 <a class="app-proof" href="https://adoblake.github.io/2DAY-APP/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="Try live 2DAY app" aria-label="Try live 2DAY app">
-<img alt="Current 2DAY Home screen with Rising Bars branding, maintenance goal, journey progress, and current focus" loading="lazy" src="assets/2day/2day-home-v12-1.png"/>
+<img alt="Current 2DAY Home screen with Rising Bars branding, maintenance goal, journey progress, and current focus" loading="lazy" src="assets/2day/2day-home-v12-1.webp"/>
 </a>
 <div class="app-proof-notes">
 <p class="eyebrow" data-i18n="Actual app layout">Actual app layout</p>
@@ -290,20 +298,20 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 </section>
 <section aria-labelledby="bucketlist-title" class="section product-section split-case app-case" id="bucketlist-case">
 <div class="case-copy" data-reveal="">
-<p class="eyebrow" data-i18n="Product engineering / Bucketlist">Product engineering / Bucketlist</p>
+<p class="eyebrow" data-i18n="Design engineering / Bucketlist">Design engineering / Bucketlist</p>
 <h2 data-i18n="From finding a court to getting a game together." id="bucketlist-title">From finding a court to getting a game together.</h2>
 <p data-i18n="Bucketlist brings court discovery, scheduled games, and team coordination into one clear mobile journey. Find a place to play, see the next run, and keep the path from planning to playing easy to follow.">Bucketlist brings court discovery, scheduled games, and team coordination into one clear mobile journey. Find a place to play, see the next run, and keep the path from planning to playing easy to follow.</p>
-<p class="case-facts"><strong>Role:</strong> Design, front-end build, and live testing. <strong>Status:</strong> Working prototype; games and stats are browser-local, shared chat uses authenticated accounts. <strong>Source:</strong> <a href="https://github.com/adoblake/bucketlist" target="_blank" rel="noopener">GitHub repo</a>.</p>
+<p class="case-facts"><strong data-i18n="Role:">Role:</strong> <span data-i18n="Design, front-end build, and live testing.">Design, front-end build, and live testing.</span> <strong data-i18n="Status:">Status:</strong> <span data-i18n="Working prototype; games and stats are browser-local, shared chat uses authenticated accounts.">Working prototype; games and stats are browser-local, shared chat uses authenticated accounts.</span> <strong data-i18n="Source:">Source:</strong> <a href="https://github.com/adoblake/bucketlist" target="_blank" rel="noopener" data-i18n="GitHub repo">GitHub repo</a>.</p>
 <!-- TODO: add "Key decision" and "Result" -->
 <div class="case-actions">
-<a class="button button-dark" data-i18n="Try BUCKETLIST" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try BUCKETLIST</a>
+<a class="button button-dark" data-i18n="Try Bucketlist" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try Bucketlist</a>
 <button class="button button-ghost" data-i18n="View case study" data-modal-open="bucketlist" type="button">View case study</button>
-<button class="button button-ghost" data-inquiry-open="" type="button">Get in touch</button>
+<button class="button button-ghost" data-inquiry-open="" type="button" data-i18n="Get in touch">Get in touch</button>
 </div>
 </div>
 <div class="app-showcase" data-reveal="">
-<a class="app-proof" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="Try BUCKETLIST" aria-label="Try BUCKETLIST">
-<img alt="Bucketlist game-plan home with the next basketball run and demonstration progress" loading="lazy" src="assets/bucketlist/game-plan-dark.png"/>
+<a class="app-proof" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="Try Bucketlist" aria-label="Try Bucketlist">
+<img alt="Bucketlist game-plan home with the next basketball run and demonstration progress" loading="lazy" src="assets/bucketlist/game-plan-dark.webp"/>
 </a>
 <div class="app-proof-notes">
 <p class="eyebrow" data-i18n="Actual app layout">Actual app layout</p>
@@ -336,7 +344,7 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <p data-i18n="Warm, loud, approachable, and built to work from a tiny bottle label to a huge painted wall.">Warm, loud, approachable, and built to work from a tiny bottle label to a huge painted wall.</p>
 </div>
 <div class="feature-panel" data-reveal="">
-<button data-caption="Neighbors wall mark — corrected orientation" data-image="assets/neighbors/neighbors-wall-close.jpg"><img alt="Neighbors wall mark on pink brick" loading="lazy" src="assets/neighbors/neighbors-wall-close.jpg"/></button>
+<button data-caption="Neighbors wall mark — corrected orientation" data-image="assets/neighbors/neighbors-wall-close.webp"><img alt="Neighbors wall mark on pink brick" loading="lazy" src="assets/neighbors/neighbors-wall-close.webp"/></button>
 <div>
 <p class="eyebrow" data-i18n="Identity examples">Identity examples</p>
 <h3 data-i18n="Compressed into one clean proof line.">Compressed into one clean proof line.</h3>
@@ -362,10 +370,10 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <section aria-labelledby="contact-title" class="section contact-section" id="contact">
 <div class="contact-card" data-reveal="">
 <p class="eyebrow" data-i18n="Contact">Contact</p>
-<h2 id="contact-title">Hiring for a design engineer?</h2>
-<p>Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.</p>
+<h2 id="contact-title" data-i18n="Hiring for a design engineer?">Hiring for a design engineer?</h2>
+<p data-i18n="Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.">Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.</p>
 <div class="contact-actions">
-<a class="button button-paper" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+<a class="button button-paper" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé (PDF)">Résumé (PDF)</a>
 <a class="button button-outline-paper" data-i18n="Email directly" href="mailto:adoblake@gmail.com">Email directly</a>
 </div>
 </div>
@@ -406,7 +414,7 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <div class="modal-backdrop" data-inquiry-close=""></div>
 <article class="modal-panel inquiry-panel" role="document">
 <button class="modal-close" data-i18n="Close" data-inquiry-close="" type="button">Close</button>
-<p class="eyebrow" data-i18n="Start a project">Start a project</p>
+<p class="eyebrow" data-i18n="Get in touch">Get in touch</p>
 <h2 data-i18n="Send the basics." id="inquiryTitle">Send the basics.</h2>
 <p data-i18n="Nothing overcomplicated. Tell me what you’re building, what kind of help you need, and where the project stands.">Nothing overcomplicated. Tell me what you’re building, what kind of help you need, and where the project stands.</p>
 <form class="inquiry-form" id="inquiryForm">
@@ -420,6 +428,6 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 </form>
 </article>
 </div>
-<script src="i18n.js?v=c0856e7f4c"></script><script src="script.js?v=4e777afbd8"></script><script src="scroll-story.js?v=0416132216" defer></script>
+<script src="i18n.js?v=a891ec8b6b"></script><script src="script.js?v=a675ed9bc4"></script><script src="scroll-story.js?v=0416132216" defer></script>
 </body>
 </html>

@@ -111,11 +111,11 @@
 
   const projects = {
     twoday: {
-      title: '2DAY Apps Journey', label: 'Product Engineering · AI-assisted app build',
+      title: '2DAY Apps Journey', label: 'Design Engineering · AI-assisted app build',
       intro:'A meal-planning and daily follow-through app with revisable goals, browser-local progress, Google and Outlook calendar handoff, and on-device Share / QR. Optional provider-backed messaging needs a separately hosted server.',
-      role:'Product Engineer / Designer',status:'Working build',focus:'Meal planning, daily follow-through, calendar handoff',
+      role:'Design Engineer',status:'Working build',focus:'Meal planning, daily follow-through, calendar handoff',
       points:['Turn the selected wellness goal into a clear daily meal routine.','Preserve journey progress when revising the plan; review program guidance before accepting it.','Open calendar events for review and saving in Google or Outlook; share the public app using an on-device QR code.'],
-      pictures:['assets/2day/2day-home-v12-1.png','assets/2day/2day-current-day.png','assets/2day/2day-current-calendar.png','assets/2day/2day-current-guidance.png'],
+      pictures:['assets/2day/2day-home-v12-1.webp','assets/2day/2day-current-day.webp','assets/2day/2day-current-calendar.webp','assets/2day/2day-current-guidance.webp'],
       links:[['Try live 2DAY app','https://adoblake.github.io/2DAY-APP/']]
     },
     phalinx: {
@@ -123,22 +123,22 @@
       intro:"The website for Phalinx, a brand identity and web design studio. It turns a creative service into something a small business can understand, price, and start on its own.",
       role:'Designer / Front-end builder',status:'Live site',focus:'Service packaging, pricing clarity, inquiry flow',
       points:["Define the offer first: three fixed-scope packages with starting prices, so the page can sell something specific.", "Order every section around the buyer’s questions: what you do, proof, cost, how to pay, and what happens next.", "Lower the barrier to starting: milestone payments, a returning-client credit, and an inquiry form that asks for budget and timing up front."],
-      pictures:['assets/phalinx/phalinx-home.png'],links:[['Visit Phalinx','https://phalinx.space/']]
+      pictures:['assets/phalinx/phalinx-home.webp'],links:[['Visit Phalinx','https://phalinx.space/']]
     },
     bucketlist: {
-      title:'Bucketlist',label:'Product Engineering · Basketball Community',
+      title:'Bucketlist',label:'Design Engineering · Basketball Community',
       intro:'A mobile-first basketball prototype connecting Arizona court discovery, scheduled games, team setup, and personal progress. Shared groups and chat run through a separate authenticated community service.',
-      role:'Product Engineer / Designer',status:'Live prototype',focus:'Court discovery, game coordination, mobile UX',
+      role:'Design Engineer',status:'Live prototype',focus:'Court discovery, game coordination, mobile UX',
       points:['Find courts and explore scheduled games across Arizona.','Join a local-demo roster, choose a team, and track self-reported sessions.','Coordinate in shared groups and chat; game reservations and stats remain browser-local.'],
-      pictures:['assets/bucketlist/game-plan-light.png','assets/bucketlist/game-plan-dark.png','assets/bucketlist/phoenix-courts.png','assets/bucketlist/mobile-teams.png','assets/bucketlist/showcase-stats.png'],
-      links:[['Try BUCKETLIST','https://adoblake.github.io/bucketlist/'],['View source','https://github.com/adoblake/bucketlist']]
+      pictures:['assets/bucketlist/game-plan-light.webp','assets/bucketlist/game-plan-dark.webp','assets/bucketlist/phoenix-courts.webp','assets/bucketlist/mobile-teams.webp','assets/bucketlist/showcase-stats.webp'],
+      links:[['Try Bucketlist','https://adoblake.github.io/bucketlist/'],['View source','https://github.com/adoblake/bucketlist']]
     },
     neighbors: {
       title:'Neighbors Bar',label:'Brand Identity · Environmental Graphics',
       intro:'A neighborhood bar identity carried from expressive typography into signage, murals, and real-world use.',
       role:'Visual / Brand Designer',status:'Real-world application',focus:'Wordmark, environmental graphics, brand system',
       points:['Develop an expressive wordmark and supporting marks.','Explore visual directions in real brand environments.','Apply the identity at different scales, including a painted exterior.'],
-      pictures:['assets/neighbors/neighbors-wordmark.png','assets/neighbors/neighbors-wall-close.jpg','assets/neighbors/neighbors-building.jpg','assets/neighbors/neighbors-mood-orange.png'],
+      pictures:['assets/neighbors/neighbors-wordmark.webp','assets/neighbors/neighbors-wall-close.webp','assets/neighbors/neighbors-building.webp','assets/neighbors/neighbors-mood-orange.webp'],
       links:[['Live site','https://neighborsgso.com/']]
     }
   };
@@ -227,7 +227,11 @@
     data.links.forEach(([label,url])=>{const a=document.createElement('a');a.className='button button-ghost';a.textContent=translate(label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);});
     openDialog(dialog);
   };
-  $$('[data-modal-open]').forEach(el=>el.addEventListener('click',()=>renderProject(el.dataset.modalOpen)));
+  $$('[data-modal-open]').forEach(el=>el.addEventListener('click',()=>{
+    // A mouse-only preview cannot take focus: hand it to the card's real button so closing returns there.
+    if(!el.matches('button,a')) $('button[data-modal-open]',el.closest('.project-card')||document)?.focus({preventScroll:true});
+    renderProject(el.dataset.modalOpen);
+  }));
   $('#modalExamplesToggle')?.addEventListener('click',()=>{
     const list=$('#projectModalExamples'), now=!list.classList.contains('is-open');
     list.classList.toggle('is-open',now);list.setAttribute('aria-hidden',String(!now));

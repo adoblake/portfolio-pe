@@ -313,6 +313,7 @@
   background: #e4e4ec;
   cursor: pointer; /* decorative preview; the "Open project" button is the accessible control */
 }
+.work-section .visual-phalinx::before { content: none; } /* the shared inner outline would cross the preview */
 .work-section .visual-phalinx .project-number { color: #10122f; }
 .work-section .visual-phalinx .phalinx-mini {
   display: grid;

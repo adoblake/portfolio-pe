@@ -42,3 +42,7 @@
 .examples-line .eyebrow{margin:0 0 4px;color:var(--ink)}
 [hidden]{display:none!important}
 @media(max-width:700px){.modal-panel{padding:55px 24px 28px}.inquiry-form{grid-template-columns:1fr}.examples-panel{grid-template-columns:1fr}.examples-panel img{height:210px}}
+
+/* Hyphenate only long words, and never start a Japanese line with small kana. */
+:is(h1,h2,h3){hyphenate-limit-chars:12 5 5}
+html[lang="ja"] :is(h1,h2,h3){line-break:strict}

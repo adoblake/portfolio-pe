@@ -15,6 +15,9 @@ The Instagram motion reference informs restrained motion, not a replacement of t
 ## Asset note
 Four large Only In Naples illustration SVGs were exported as visually equivalent 720 × 1152 embedded-WebP SVG previews for reliable GitHub upload. Their file paths remain unchanged. The original full-vector designs remain in the archived Round 31.7 ZIP if needed for future print-quality work.
 
+## Images
+Pages load WebP versions of raster images (same path, `.webp`); keep the original PNG/JPG beside each one as the source. The sharing image is `assets/brand/share-card.png` (1200 × 630).
+
 ## Review requirements
 Translation packs cover English, Spanish, French, Simplified Chinese, and Japanese. Native-speaker copy review and actual desktop/mobile visual QA are still recommended before public publication.
 
