@@ -70,8 +70,14 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <li><p data-i18n="Games and stats are browser-local prototypes; shared chat uses authenticated accounts">Games and stats are browser-local prototypes; shared chat uses authenticated accounts</p></li>
 </ol>
 </section>
-<!-- TODO (Adonnis): add a "Key decision" note here: what you chose, what you rejected, and why (2–3 sentences). -->
-<!-- TODO (Adonnis): add a "Result" note here: a real number, or what you would measure next. -->
+<section aria-labelledby="decision-title" class="project-notes project-reflection">
+<h2 data-i18n="Key decision" id="decision-title">Key decision</h2>
+<div class="reflection-body"><h3 data-i18n="Build the court map ahead of time, not on every visit.">Build the court map ahead of time, not on every visit.</h3><p data-i18n="The map first asked OpenStreetMap’s live servers for courts as people panned, and those lookups often timed out and left the map empty; a first nationwide pull ran five hours and finished only Alabama. So the directory is now built ahead of time from daily state downloads, split into small map tiles, and only the tiles on screen load. It rebuilds itself every month, and live lookups run only where the directory has no data.">The map first asked OpenStreetMap’s live servers for courts as people panned, and those lookups often timed out and left the map empty; a first nationwide pull ran five hours and finished only Alabama. So the directory is now built ahead of time from daily state downloads, split into small map tiles, and only the tiles on screen load. It rebuilds itself every month, and live lookups run only where the directory has no data.</p></div>
+</section>
+<section aria-labelledby="result-title" class="project-notes project-reflection">
+<h2 data-i18n="Result" id="result-title">Result</h2>
+<div class="reflection-body"><h3 data-i18n="73,324 court locations across the US.">73,324 court locations across the US.</h3><p data-i18n="On a mobile test (slow 4G), courts appear on the map in 1.43 s instead of 2.10 s, and the first load is half the size: 172 KB instead of 342 KB.">On a mobile test (slow 4G), courts appear on the map in 1.43 s instead of 2.10 s, and the first load is half the size: 172 KB instead of 342 KB.</p></div>
+</section>
 <nav aria-label="Next project" class="project-next" data-i18n-aria-label="Next project">
 <a class="next-link" href="phalinx.html"><span class="next-copy"><span class="eyebrow" data-i18n="Next project">Next project</span><strong>Phalinx <span aria-hidden="true">→</span></strong></span><span aria-hidden="true" class="tile-media tile-phalinx tile-screen"><img alt="" loading="lazy" src="assets/phalinx/phalinx-card.webp"/></span></a>
 <a class="text-button" data-i18n="All work" href="index.html#work">All work</a>
@@ -86,6 +92,6 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <span>© 2026 Adonnis Blake</span>
 <a data-i18n="Home" href="index.html#top">Home</a>
 </footer>
-<script src="i18n.js?v=d73afca8a8"></script><script src="script.js?v=c2fe95897c"></script>
+<script src="i18n.js?v=147286abfe"></script><script src="script.js?v=c2fe95897c"></script>
 </body>
 </html>
