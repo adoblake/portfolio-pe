@@ -13,7 +13,11 @@
   margin: 16px 0 0;
   font-size: var(--type-hero);
 }
-.home-work { padding-top: clamp(56px, 7vw, 104px); }
+/* The Work link and skip link land with the "Selected work" rule just under the header:
+   space above the section is margin (not padding), and no extra scroll margin. */
+.home-work { margin-top: clamp(56px, 7vw, 104px); padding-top: 0; scroll-margin-top: 0; }
+/* Skip-link targets take focus for screen readers; no ring around the whole section. */
+.home-work:focus, .about-hero:focus { outline: none; }
 .home-work .section-head { max-width: none; padding-top: 22px; border-top: 1px solid var(--line); }
 
 /* Project tiles: large image, serif title on the left, type on the right. */
