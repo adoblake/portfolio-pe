@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-PAGES = ["index.html", "about.html"]
+PAGES = sorted(p.name for p in Path(".").glob("*.html"))
 LINK = re.compile(r'((?:href|src)=")([\w.-]+\.(?:css|js))(?:\?v=[0-9a-f]*)?(")')
 
 
