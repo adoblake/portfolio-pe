@@ -23,6 +23,44 @@
   themeButtons.forEach(btn => btn.addEventListener('click', () => setTheme(page.dataset.theme === 'dark' ? 'light' : 'dark')));
   window.addEventListener('portfolio:language', () => setTheme(page.dataset.theme));
 
+  // Work-first strip: hovering or focusing a project names it in the serif line.
+  const workNow = $('[data-work-now-title]'), workType = $('[data-work-now-type]');
+  if (workNow && workType) {
+    const showWork = link => {
+      workNow.textContent = translate(link.dataset.workTitle);
+      workType.dataset.i18n = link.dataset.workType;
+      workType.textContent = translate(link.dataset.workType);
+    };
+    $$('.work-index-list a').forEach(link => ['mouseenter', 'focus'].forEach(type => link.addEventListener(type, () => showWork(link))));
+  }
+
+  // Contact dock: copy the email address, and show local time in Phoenix.
+  const copyButton = $('[data-copy-email]'), dockStatus = $('[data-dock-status]');
+  copyButton?.addEventListener('click', async () => {
+    const email = copyButton.dataset.copyEmail, hint = $('.dock-hint', copyButton);
+    try { await navigator.clipboard.writeText(email); }
+    catch (_) { window.location.href = 'mailto:' + email; return; }
+    copyButton.classList.add('is-copied');
+    hint.textContent = translate('Copied');
+    if (dockStatus) dockStatus.textContent = translate('Email copied');
+    clearTimeout(copyButton.resetTimer);
+    copyButton.resetTimer = setTimeout(() => {
+      copyButton.classList.remove('is-copied');
+      hint.textContent = translate('Copy');
+      if (dockStatus) dockStatus.textContent = '';
+    }, 2200);
+  });
+  const clock = $('[data-phoenix-time]');
+  if (clock) {
+    const tick = () => {
+      const now = new Date();
+      clock.textContent = new Intl.DateTimeFormat(locale(), {hour: 'numeric', minute: '2-digit', timeZone: 'America/Phoenix'}).format(now);
+      clock.dateTime = now.toISOString();
+    };
+    tick(); setInterval(tick, 20000);
+    window.addEventListener('portfolio:language', tick);
+  }
+
   // Mobile navigation with real expanded state.
   const menu = $('.menu-button');
   const mobileNav = $('#mobileNav');
