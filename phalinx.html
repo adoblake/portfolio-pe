@@ -69,8 +69,14 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <li><span data-i18n="How it was built">How it was built</span><h3 data-i18n="Built around the offer">Built around the offer</h3><p data-i18n="The page is organized around scope, pricing, and process. Each section answers the next buyer question in order, and concept work is labeled fictional so trust is earned, not implied.">The page is organized around scope, pricing, and process. Each section answers the next buyer question in order, and concept work is labeled fictional so trust is earned, not implied.</p></li>
 </ol>
 </section>
-<!-- TODO (Adonnis): add a "Key decision" note here: what you chose, what you rejected, and why (2–3 sentences). -->
-<!-- TODO (Adonnis): add a "Result" note here: a real number, or what you would measure next. -->
+<section aria-labelledby="decision-title" class="project-notes project-reflection">
+<h2 data-i18n="Key decision" id="decision-title">Key decision</h2>
+<div class="reflection-body"><h3 data-i18n="Show the price up front; invoice after the proposal.">Show the price up front; invoice after the proposal.</h3><p data-i18n="Instead of asking owners to book a call for a quote, the site lists three packages with starting prices and previews a 50 / 25 / 25 milestone split, so people know the range before they reach out. Payment stays off the site: Stripe invoices go out only after a proposal is signed, so there’s no checkout to build, secure or maintain.">Instead of asking owners to book a call for a quote, the site lists three packages with starting prices and previews a 50 / 25 / 25 milestone split, so people know the range before they reach out. Payment stays off the site: Stripe invoices go out only after a proposal is signed, so there’s no checkout to build, secure or maintain.</p></div>
+</section>
+<section aria-labelledby="result-title" class="project-notes project-reflection">
+<h2 data-i18n="Result" id="result-title">Result</h2>
+<div class="reflection-body"><h3 data-i18n="100 for accessibility, best practices and SEO.">100 for accessibility, best practices and SEO.</h3><p data-i18n="Performance scores 95 on mobile and 100 on desktop (Lighthouse, Nov 30, 2026), after self-hosting the fonts, serving right-sized photos and shrinking the logo from 556 px to 96 px. Next I’d measure how many visitors open a package and send an inquiry.">Performance scores 95 on mobile and 100 on desktop (Lighthouse, Nov 30, 2026), after self-hosting the fonts, serving right-sized photos and shrinking the logo from 556 px to 96 px. Next I’d measure how many visitors open a package and send an inquiry.</p></div>
+</section>
 <div class="project-gallery">
 <img alt="Phalinx selected work section" loading="lazy" src="assets/phalinx/phalinx-work.webp"/>
 <img alt="Phalinx packages with starting prices" loading="lazy" src="assets/phalinx/phalinx-packages.webp"/>
@@ -91,6 +97,6 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <span>© 2026 Adonnis Blake</span>
 <a data-i18n="Home" href="index.html#top">Home</a>
 </footer>
-<script src="i18n.js?v=147286abfe"></script><script src="script.js?v=c2fe95897c"></script>
+<script src="i18n.js?v=042852bcda"></script><script src="script.js?v=c2fe95897c"></script>
 </body>
 </html>
