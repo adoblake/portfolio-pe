@@ -21,7 +21,7 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <link href="assets/brand/adonnis-brand-icon.png" rel="icon" type="image/png"/>
 <link href="assets/brand/adonnis-brand-icon.png" rel="apple-touch-icon"/>
 <link href="styles.css?v=1c3d6984ef" rel="stylesheet"/><link href="interaction.css?v=6707f827b4" rel="stylesheet"/><link href="navigation.css?v=df268bb4ef" rel="stylesheet"/>
-<link href="theme-contrast.css?v=f7cd2ef5aa" rel="stylesheet"/><link href="simple.css?v=4d684d4b58" rel="stylesheet"/><link href="studio-polish.css?v=4f4edba51f" rel="stylesheet"/>
+<link href="theme-contrast.css?v=f7cd2ef5aa" rel="stylesheet"/><link href="simple.css?v=6f73f7bbc9" rel="stylesheet"/><link href="studio-polish.css?v=4f4edba51f" rel="stylesheet"/>
 </head>
 <body class="project-body">
 <a class="skip" data-i18n="Skip to project" href="#project">Skip to project</a>
@@ -70,8 +70,14 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <li><p data-i18n="Home and Day keep daily actions clear; Share / QR helps pass the app along">Home and Day keep daily actions clear; Share / QR helps pass the app along</p></li>
 </ol>
 </section>
-<!-- TODO (Adonnis): add a "Key decision" note here: what you chose, what you rejected, and why (2–3 sentences). -->
-<!-- TODO (Adonnis): add a "Result" note here: a real number, or what you would measure next. -->
+<section aria-labelledby="decision-title" class="project-notes project-reflection">
+<h2 data-i18n="Key decision" id="decision-title">Key decision</h2>
+<div class="reflection-body"><h3 data-i18n="Calendar links, not a calendar connection.">Calendar links, not a calendar connection.</h3><p data-i18n="I dropped a paid server and OAuth so 2DAY wouldn’t need access to anyone’s calendar. Each meal and workout opens prefilled in Google or Outlook, where people review it and pick the calendar. It runs free on GitHub Pages; the trade-off is that Outlook needs Repeat set by hand, and a revised plan doesn’t update events already saved.">I dropped a paid server and OAuth so 2DAY wouldn’t need access to anyone’s calendar. Each meal and workout opens prefilled in Google or Outlook, where people review it and pick the calendar. It runs free on GitHub Pages; the trade-off is that Outlook needs Repeat set by hand, and a revised plan doesn’t update events already saved.</p></div>
+</section>
+<section aria-labelledby="result-title" class="project-notes project-reflection">
+<h2 data-i18n="Result" id="result-title">Result</h2>
+<div class="reflection-body"><h3 data-i18n="Free to host. No calendar access needed.">Free to host. No calendar access needed.</h3><p data-i18n="Four automated test suites run on every push. Next I’d measure how many people save at least one calendar event after setup.">Four automated test suites run on every push. Next I’d measure how many people save at least one calendar event after setup.</p></div>
+</section>
 <nav aria-label="Next project" class="project-next" data-i18n-aria-label="Next project">
 <a class="next-link" href="bucketlist.html"><span class="next-copy"><span class="eyebrow" data-i18n="Next project">Next project</span><strong>Bucketlist <span aria-hidden="true">→</span></strong></span><span aria-hidden="true" class="tile-media tile-bucketlist tile-phones"><img alt="" loading="lazy" src="assets/bucketlist/game-plan-dark.webp"/><img alt="" loading="lazy" src="assets/bucketlist/phoenix-courts.webp"/></span></a>
 <a class="text-button" data-i18n="All work" href="index.html#work">All work</a>
@@ -86,6 +92,6 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <span>© 2026 Adonnis Blake</span>
 <a data-i18n="Home" href="index.html#top">Home</a>
 </footer>
-<script src="i18n.js?v=71fb5e4a78"></script><script src="script.js?v=c2fe95897c"></script>
+<script src="i18n.js?v=d73afca8a8"></script><script src="script.js?v=c2fe95897c"></script>
 </body>
 </html>

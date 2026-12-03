@@ -33,7 +33,7 @@ Translation packs cover English, Spanish, French, Simplified Chinese, and Japane
 3. `.project-stage`: the screenshots large, on the project's stage color. Phone apps show every screen side by side (`.stage-phones`, `--count`); websites show the homepage in a browser frame; identity work shows the mark.
 4. `.project-summary`: the case paragraph in the serif, offset to the second column.
 5. `.project-notes`: "What it does" with a numbered list (app features, or the three Phalinx cards).
-6. HTML TODO comments for **Key decision** and **Result**. Fill them with real facts; never invent numbers.
+6. `.project-reflection` sections for **Key decision** (what was chosen, what was rejected, why) and **Result** (a real number, or what would be measured next), each a serif `h3` plus one paragraph. Until the facts are confirmed, a page keeps HTML TODO comments here instead. Never invent numbers. `2day.html` has both.
 7. Optional `.project-gallery` for extra screenshots (desktop sites and identity work).
 8. `.project-next`: the next project in the loop 2DAY → Bucketlist → Phalinx → Neighbors Bar → 2DAY, plus "All work".
 

@@ -176,6 +176,12 @@
 .project-notes li > span { color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .project-notes li h3 { margin: 8px 0 10px; font-size: clamp(24px, 2vw, 30px); }
 
+/* Key decision and Result: same rail as "What it does", one statement each. */
+.project-reflection { margin-top: clamp(48px, 6vw, 88px); }
+.reflection-body { max-width: 62ch; }
+.reflection-body h3 { margin: 0; font-size: clamp(26px, 2.4vw, 36px); }
+.reflection-body p { margin: 14px 0 0; color: var(--muted); }
+
 .project-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
