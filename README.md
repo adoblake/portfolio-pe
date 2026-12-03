@@ -1,14 +1,14 @@
 # Adonnis Blake — Design Engineer Portfolio
 
-A static portfolio showing design-engineering work: two live apps (2DAY and Bucketlist), plus brand and web projects, with case studies, light/dark theming, and five-language support.
+A static portfolio showing design-engineering work: two live apps (2DAY and Bucketlist), the live Phalinx studio site (https://phalinx.space/), plus brand projects, with case studies, light/dark theming, and five-language support.
 
 <!-- Add your live URL here, e.g. **Live site:** https://adoblake.github.io/portfolio-pe/ -->
 
 ## What it demonstrates
 
 - **Front-end craft:** hand-written HTML, CSS, and JavaScript with no framework or build step.
-- **Accessibility:** skip link, keyboard-operable modals and accordions, reduced-motion support, and an automated color-contrast check for both themes.
-- **Responsive design:** desktop and mobile navigation, scroll-linked workflow section, light/dark theme with saved preference.
+- **Accessibility:** skip links, keyboard-operable menu and accordions, reduced-motion support, and an automated color-contrast check for both themes.
+- **Responsive design:** desktop and mobile navigation, one page per project, scroll-linked workflow section, light/dark theme with saved preference.
 - **Internationalization:** English, Español, Français, 简体中文, 日本語 (`i18n.js`), with a translation-key coverage check.
 - **Quality habits:** scripted checks for contrast, links, and site structure (see below).
 
@@ -30,16 +30,17 @@ Open `http://localhost:8000`. No backend, account, or build system is required.
 | --- | --- |
 | `check-site.py` | Site structure and asset references |
 | `check-theme-contrast.py` | Text/background contrast in both themes |
-| `check-2day-links.js` | Links to the 2DAY app |
-| `check-studio-copy.js` | Copy consistency |
+| `check-2day-links.js` | Home → 2DAY page → live app |
+| `check-studio-copy.js` | Translation coverage and shared styles on every page |
 
 ## Structure
 
-- `index.html` — home, work, workflow, contact
-- `about.html` — about page
-- `styles.css` plus `interaction.css`, `navigation.css`, `work-showcase.css`, `scroll-story.css`, `studio-polish.css`, `theme-contrast.css` — layered styles
+- `index.html` — intro, project list, maker block, contact
+- `2day.html`, `bucketlist.html`, `phalinx.html`, `neighbors-bar.html` — one page per project
+- `about.html` — about, stack, workflow, method
+- `styles.css` plus `interaction.css`, `navigation.css`, `theme-contrast.css`, `simple.css`, `studio-polish.css` — layered styles
 - `i18n.js` — language packs and selector
-- `script.js`, `scroll-story.js` — interactions
+- `script.js` — interactions
 - `assets/` — project and portrait images
 
 ## Notes

@@ -1,6 +1,6 @@
 # Accessibility review — November 14, 2026
 
-Target: WCAG 2.2 Level AA for the portfolio Home and About pages and their shared navigation, project/image dialogs, and inquiry form. This is an implementation review, not a conformance certification. Linked apps and external sites (including phalinx.space) are outside this review.
+Target: WCAG 2.2 Level AA for the portfolio Home, About and project pages and their shared navigation, contact dock, and inquiry form. This is an implementation review, not a conformance certification. Linked apps and external sites (including phalinx.space) are outside this review.
 
 ## Findings and changes
 
@@ -9,6 +9,10 @@ Target: WCAG 2.2 Level AA for the portfolio Home and About pages and their share
 3. **Project and image dialogs — checks pass.** Closed dialogs are hidden and inert. Opening focuses the actual Close button rather than the non-focusable backdrop; background content becomes inert. Forward/reverse Tab cycles stay inside. Escape and Close restore the opener. The image dialog is named by its caption, and the examples toggle identifies its controlled region. Relevant criteria: 2.1.1, 2.1.2, 2.4.3, 4.1.2.
 4. **Inquiry form — checks pass.** Existing explicit labels and native required/email validation remain in use; name and email now have appropriate autocomplete purposes. Invalid submission focuses the first missing field. Tests do not send an email. Relevant criteria: 1.3.5, 3.3.1, 3.3.2, 4.1.2.
 5. **About and responsive content — checks pass.** Skip navigation works on About. Translated hero/workflow content wraps instead of widening a 320px layout. Shared product-case layouts remain intact. English text-spacing overrides were checked at 1440, 390, and 320px for horizontal overflow. Relevant criteria: 1.4.10, 1.4.12.
+
+## Update — December 3, 2026 (simple site)
+
+Project and image dialogs were removed: each project now has its own page (`2day.html`, `bucketlist.html`, `phalinx.html`, `neighbors-bar.html`) with a skip link to `#project`, an `h1`, a facts list, and a labeled next-project navigation. Home's project tiles are single links whose names are the visible title and type. `tests/accessibility.cjs` now scans all six pages at 320 and 1440 px, both themes, and five languages (120 page states plus open-menu scans), and checks the Home project order and the next-project loop. A local run of the same matrix found zero automated violations and no horizontal overflow at ten widths from 320 to 1920 px. The findings below describe the earlier two-page site.
 
 ## Verification
 

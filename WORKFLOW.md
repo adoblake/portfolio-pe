@@ -6,8 +6,8 @@
 ## Future rounds
 1. Start from the latest reviewed `main` branch. Do not start from an old ZIP or unrelated BucketList repository.
 2. Create a short-lived branch such as `round-31-8-hero-polish`.
-3. Change only the approved scope, preserving the current two-font system, project imagery, layout, modals and all five languages.
-4. Commit **all source and asset changes**. Run `python3 asset-versions.py` after any CSS or JS change (it refreshes the `?v=` cache tags in `index.html` and `about.html`), then `node --check script.js`, `node --check i18n.js`, and `python3 check-site.py`.
+3. Change only the approved scope, preserving the current two-font system, project imagery, layout, and all five languages.
+4. Commit **all source and asset changes**. Run `python3 asset-versions.py` after any CSS or JS change (it refreshes the `?v=` cache tags in every top-level HTML page), then `node --check script.js`, `node --check i18n.js`, and `python3 check-site.py`.
 5. Open a pull request with a before/after summary and visual checks. Merge after review, then base the next iteration on `main`.
 
 The Instagram motion reference informs restrained motion, not a replacement of the Round 31 design. The portfolio is a distinct project from `adoblake/making-bucketlist`.
@@ -15,13 +15,32 @@ The Instagram motion reference informs restrained motion, not a replacement of t
 ## Asset note
 Four large Only In Naples illustration SVGs were exported as visually equivalent 720 × 1152 embedded-WebP SVG previews for reliable GitHub upload. Their file paths remain unchanged. The original full-vector designs remain in the archived Round 31.7 ZIP if needed for future print-quality work.
 
+## Images
+Pages load WebP versions of raster images (same path, `.webp`); keep the original PNG/JPG beside each one as the source. Phalinx screenshots come from https://phalinx.space/ at 1440 px wide, reduced motion, with the hosting badge hidden; recapture them when that site changes. The sharing image is `assets/brand/share-card.png` (1200 × 630).
+
 ## Review requirements
 Translation packs cover English, Spanish, French, Simplified Chinese, and Japanese. Native-speaker copy review and actual desktop/mobile visual QA are still recommended before public publication.
 
 ## Design standard for every addition
 
-Use the established portfolio components before introducing a new layout. 2DAY is the reference for product case studies: a `.app-case` section with `.case-copy` (eyebrow, serif heading, concise paragraph, and `.case-actions`) followed by `.app-showcase` (one linked `.app-proof` screenshot and `.app-proof-notes` with an eyebrow, serif subheading, and concise feature list). Bucketlist uses this same component. Supporting screenshots belong in the existing project dialog behind “More,” rather than a separate full-width gallery.
+**Site structure (simple site).** Home is a short intro (eyebrow and headline, no portrait), the Selected work list, a maker block (portrait, About heading, the intro paragraph, and links to About, the résumé and GitHub), and Contact. Stack & practices, the ticket-to-tested-behavior workflow, and Method live on About. Each project has its own page; there are no project or image dialogs.
 
-Keep the shared serif/sans typography, theme tokens, border radii, spacing, button hierarchy, title casing, responsive breakpoints, scroll reveals, and reduced-motion behavior. Reuse the existing Selected Work card pattern for new projects. Web-strategy projects without app screens (Phalinx, which replaced Society 5ive as card 03) use a CSS miniature of the live site inside `.project-visual` plus a three-card `.simple-case` bento: what it's for, what it can do, how it was built. Describe strategy, not tools. Do not create project-specific layout overrides when the shared component covers the need.
+**Home project list.** `.work-tiles` holds one `.work-tile` per project: a 4:3 `.tile-media` frame with the project's fixed stage color (2DAY black, Bucketlist cream `#e7e2d8`, Phalinx lavender `#e4e4ec`, Neighbors Bar black), then the number and serif title on the left and the translated type on the right. Two columns, one column from 640 px down.
 
-Before handoff, compare the new section with 2DAY at desktop, tablet, and phone widths in both themes. Check all five languages, live links, project dialog, keyboard access, image loading, and horizontal overflow. Document any intentional departure from the established layout; do not silently introduce one.
+**Project pages** (`2day.html`, `bucketlist.html`, `phalinx.html`, `neighbors-bar.html`; `2day.html` is the reference). In order:
+1. `.project-head`: eyebrow with `NN / 04` and the type, the serif title as `h1`, a one-line `.project-sub`.
+2. `.project-facts`: Role, Status, Focus, and Links (live site first, then source), as a `dl` in four columns under a hairline.
+3. `.project-stage`: the screenshots large, on the project's stage color. Phone apps show every screen side by side (`.stage-phones`, `--count`); websites show the homepage in a browser frame; identity work shows the mark.
+4. `.project-summary`: the case paragraph in the serif, offset to the second column.
+5. `.project-notes`: "What it does" with a numbered list (app features, or the three Phalinx cards).
+6. HTML TODO comments for **Key decision** and **Result**. Fill them with real facts; never invent numbers.
+7. Optional `.project-gallery` for extra screenshots (desktop sites and identity work).
+8. `.project-next`: the next project in the loop 2DAY → Bucketlist → Phalinx → Neighbors Bar → 2DAY, plus "All work".
+
+Every visible string uses `data-i18n` with an English key that exists in all five packs; reuse existing keys before adding new ones. Image alt text stays in English. A new project needs a page, a tile on Home, a place in the next-project loop (update the previous page's link and `tests/accessibility.cjs`), and its pictures under `assets/`.
+
+**Contact dock** (`.contact-dock`, an `aside` landmark on every page): copy-to-clipboard email and the local time in Phoenix. It floats at the bottom from 1024 px up and sits above the footer on smaller screens.
+
+All of this lives in `simple.css`. Content stays visible without animation: do not hide text or images until they scroll into view.
+
+Before handoff, compare the new page or section with `2day.html` at desktop, tablet, and phone widths in both themes. Check all five languages, live links, the next-project loop, keyboard access, image loading, and horizontal overflow. Document any intentional departure from the established layout; do not silently introduce one.

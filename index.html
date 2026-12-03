@@ -10,20 +10,19 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <meta content="Adonnis Blake — Design Engineer" property="og:title"/>
 <meta content="I design interfaces and build them: live apps, accessible front-end, and changes tested in the real product." property="og:description"/>
 <meta content="website" property="og:type"/>
+<link href="https://adoblake.github.io/portfolio-pe/" rel="canonical"/>
+<meta content="https://adoblake.github.io/portfolio-pe/" property="og:url"/>
+<meta content="Adonnis Blake" property="og:site_name"/>
+<meta content="https://adoblake.github.io/portfolio-pe/assets/brand/share-card.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Adonnis Blake, design engineer: I design interfaces and build them." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
 <link href="assets/brand/adonnis-brand-icon.png" rel="icon" type="image/png"/>
 <link href="assets/brand/adonnis-brand-icon.png" rel="apple-touch-icon"/>
-<link as="image" href="assets/profile/adonnis-portrait.jpg" rel="preload"/>
-<link href="styles.css?v=1c3d6984ef" rel="stylesheet"/><link href="interaction.css?v=c7dfd8cf5f" rel="stylesheet"/><link href="navigation.css?v=df268bb4ef" rel="stylesheet"/><link href="work-showcase.css?v=73d6e37c05" rel="stylesheet"/><link href="scroll-story.css?v=0881466326" rel="stylesheet"/>
-<link href="theme-contrast.css?v=f7cd2ef5aa" rel="stylesheet"/><link href="studio-polish.css?v=4f4edba51f" rel="stylesheet"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adonnis Blake","jobTitle":"Design Engineer","sameAs":["https://github.com/adoblake"],"email":"mailto:adoblake@gmail.com"}</script>
-<style>
-.stack-strip dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0 0}
-.stack-strip dl>div{padding:1rem;border:1px solid color-mix(in srgb,currentColor 18%,transparent);border-radius:12px}
-.stack-strip dt{font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;opacity:.7}
-.stack-strip dd{margin:.35rem 0 0}
-.case-facts{font-size:.95rem;margin:1rem 0}
-.evidence-links{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem}
-</style>
+<link href="styles.css?v=1c3d6984ef" rel="stylesheet"/><link href="interaction.css?v=6707f827b4" rel="stylesheet"/><link href="navigation.css?v=df268bb4ef" rel="stylesheet"/>
+<link href="theme-contrast.css?v=f7cd2ef5aa" rel="stylesheet"/><link href="simple.css?v=4d684d4b58" rel="stylesheet"/><link href="studio-polish.css?v=4f4edba51f" rel="stylesheet"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Adonnis Blake","jobTitle":"Design Engineer","url":"https://adoblake.github.io/portfolio-pe/","image":"https://adoblake.github.io/portfolio-pe/assets/profile/adonnis-portrait.jpg","sameAs":["https://github.com/adoblake"],"email":"mailto:adoblake@gmail.com"}</script>
 </head>
 <body>
 <a class="skip" data-i18n="Skip to work" href="#work">Skip to work</a>
@@ -33,393 +32,70 @@ try { const saved = localStorage.getItem('portfolio-theme'); if (saved === 'dark
 <span class="brand-mark"><img alt="" src="assets/brand/adonnis-brand-icon.png"/></span>
 <span class="brand-copy"><strong>Adonnis Blake</strong><small data-i18n="Design Engineer · UI · Front-end">Design Engineer · UI · Front-end</small></span>
 </a>
-<nav aria-label="Primary navigation" class="site-nav">
+<nav data-i18n-aria-label="Primary navigation" aria-label="Primary navigation" class="site-nav">
 <a data-i18n="Work" href="#work">Work</a>
-<a data-i18n="Method" href="#method">Method</a>
 <a data-i18n="About" href="about.html">About</a>
 <a data-i18n="Contact" href="#contact">Contact</a>
 <button class="theme-toggle" data-i18n="Dark" data-theme-toggle="" type="button">Dark</button>
-<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark nav-project-button" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark nav-project-button" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé">Résumé</a>
 </nav>
 <button aria-controls="mobileNav" aria-expanded="false" class="menu-button" data-i18n="Menu" type="button">Menu</button>
 </header>
-<nav aria-label="Mobile navigation" class="mobile-nav" hidden id="mobileNav">
+<nav data-i18n-aria-label="Mobile navigation" aria-label="Mobile navigation" class="mobile-nav" hidden id="mobileNav">
 <a data-i18n="Work" href="#work">Work</a>
-<a data-i18n="Method" href="#method">Method</a>
 <a data-i18n="About" href="about.html">About</a>
 <a data-i18n="Contact" href="#contact">Contact</a>
 <button class="theme-toggle" data-i18n="Dark" data-theme-toggle="" type="button">Dark</button>
-<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé</a>
+<label class="language-control"><span class="sr-only" data-i18n="Website language">Website language</span><select aria-label="Website language" data-language-select=""><option value="en">EN</option><option value="es">ES</option><option value="fr">FR</option><option value="zh">中文</option><option value="ja">日本語</option></select></label><a class="button button-dark" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé">Résumé</a>
 </nav>
 <main id="top">
-<section aria-label="Portfolio introduction" class="hero apple-hero">
-<div class="hero-copy" data-reveal="">
-<p class="eyebrow">Design Engineer · Open to roles</p>
-<h1>I design interfaces and build them.</h1>
-<p class="lead" data-i18n="I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.">I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.</p>
-<div class="hero-actions"><a class="button button-dark" href="#work">View live work</a> <a class="button button-ghost" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a> <a class="button button-ghost" href="https://github.com/adoblake" target="_blank" rel="noopener">GitHub</a></div>
-</div>
-<aside aria-label="Portfolio summary card" class="hero-product" data-reveal="">
-<div class="hero-device">
-<img alt="Portrait of Adonnis Blake" data-hero-parallax="" src="assets/profile/adonnis-portrait.jpg"/>
-<div class="device-overlay">
-<span>AB</span>
-<p>Design Engineer · UI · Front-end · Live testing</p>
-</div>
-</div>
-</aside>
+<section aria-labelledby="intro-title" class="home-intro">
+<p class="eyebrow" data-i18n="Design Engineer · Open to roles">Design Engineer · Open to roles</p>
+<h1 data-i18n="I design interfaces and build them." id="intro-title">I design interfaces and build them.</h1>
 </section>
-<section aria-labelledby="stack-title" class="section stack-strip">
-<p class="eyebrow" id="stack-title">Stack &amp; practices</p>
-<!-- Add Figma, React, TypeScript, etc. here ONLY if you can discuss them in an interview. -->
-<dl>
-<div><dt>Front-end</dt><dd>HTML · CSS · JavaScript</dd></div>
-<div><dt>Design</dt><dd>UI/UX · Concept art · Brand identity · Layout systems</dd></div>
-<div><dt>Quality</dt><dd>Accessibility (contrast, keyboard, reduced motion) · Responsive layouts · Light/dark theming · Automated checks (Python, Node)</dd></div>
-<div><dt>Workflow</dt><dd>GitHub · GitHub Actions · Claude · Live testing</dd></div>
-</dl>
-</section>
-<section aria-labelledby="quick-read-title" class="section quick-read">
-<div class="section-head compact" data-reveal="">
-<p class="eyebrow" data-i18n="The quick read">The quick read</p>
-<h2 data-i18n="A product engineer built on a creative foundation." id="quick-read-title">A product engineer built on a creative foundation.</h2>
-<p data-i18n="I learned to communicate through images, stories, and interfaces before I wrote product code. That perspective shapes how I read tickets, map user journeys, work with AI, and test what people actually experience.">I learned to communicate through images, stories, and interfaces before I wrote product code. That perspective shapes how I read tickets, map user journeys, work with AI, and test what people actually experience.</p>
-</div>
-<div role="group" aria-label="Core creative lanes" class="feature-strip quick-lanes" data-reveal="">
-<article><span>01</span><h3 data-i18n="Product engineering">Product engineering</h3><p data-i18n="Turning real tickets into product fixes, working behavior, and testable improvements.">Turning real tickets into product fixes, working behavior, and testable improvements.</p></article>
-<article><span>02</span><h3 data-i18n="Art + design thinking">Art + design thinking</h3><p data-i18n="Concept art, comics, and UX trained me to see the whole journey — not just a screen or line of code.">Concept art, comics, and UX trained me to see the whole journey — not just a screen or line of code.</p></article>
-<article><span>03</span><h3 data-i18n="AI-assisted solving">AI-assisted solving</h3><p data-i18n="Using Claude as a build partner to reason through code, edge cases, and solution paths.">Using Claude as a build partner to reason through code, edge cases, and solution paths.</p></article>
-<article><span>04</span><h3 data-i18n="Live testing">Live testing</h3><p data-i18n="Checking changes against the actual product so the work moves past theory into proof.">Checking changes against the actual product so the work moves past theory into proof.</p></article>
-</div>
-</section>
-<section aria-labelledby="creative-foundation-title" class="section creative-foundation">
-<div class="creative-grid" data-reveal="">
-<div class="creative-copy">
-<p class="eyebrow" data-i18n="Creative foundation">Creative foundation</p>
-<h2 id="creative-foundation-title" data-i18n="I learned to build worlds before I built products.">I learned to build worlds before I built products.</h2>
-</div>
-<div class="creative-support">
-<p data-i18n="Drawing, comics, anime, and sci-fi made me curious about how worlds work. Design taught me to turn that curiosity into hierarchy, flows, and visual clarity. Engineering lets me make those ideas useful — and test whether they work.">Drawing, comics, anime, and sci-fi made me curious about how worlds work. Design taught me to turn that curiosity into hierarchy, flows, and visual clarity. Engineering lets me make those ideas useful — and test whether they work.</p>
-<ol class="creative-path">
-<li><span>01</span><strong data-i18n="Concept art">Concept art</strong></li>
-<li><span>02</span><strong>UI/UX</strong></li>
-<li><span>03</span><strong data-i18n="Product engineering">Product engineering</strong></li>
-</ol>
-</div>
-</div>
-</section>
-<section aria-labelledby="skill-update-title" class="section skill-update">
-<div class="section-head compact" data-reveal="">
-<p class="eyebrow" data-i18n="Product engineering workflow">Product engineering workflow</p>
-<h2 data-i18n="From ticket to tested behavior." id="skill-update-title">From ticket to tested behavior.</h2>
-<p>This is the loop I follow on every build: understand the ticket, reason through options (with Claude where it helps), make the smallest safe change, test the behavior live, then document what changed. The proof is in the repos: this site’s own repo runs automated checks for color contrast, broken links, and translation coverage.</p><p class="evidence-links"><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-theme-contrast.py" target="_blank" rel="noopener">Contrast check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-2day-links.js" target="_blank" rel="noopener">Link check</a><a class="text-button" href="https://github.com/adoblake/portfolio-pe/blob/main/check-site.py" target="_blank" rel="noopener">Site check</a></p>
-</div>
-<div class="engineering-workflow" data-reveal="">
-<div role="group" aria-label="Product engineering workflow preview" aria-live="off" class="workflow-visual" data-workflow-scroll="">
-<div class="workflow-window">
-<div class="workflow-window-top">
-<span></span><span></span><span></span>
-<p data-i18n="AI-assisted product loop">AI-assisted product loop</p>
-</div>
-<ol aria-label="Product engineering workflow steps" class="workflow-code-lines">
-<li class="is-current" data-workflow-step="1"><b>01</b><span data-i18n="Read ticket">Read ticket</span></li>
-<li data-workflow-step="2"><b>02</b><span data-i18n="Map possible fixes">Map possible fixes</span></li>
-<li data-workflow-step="3"><b>03</b><span data-i18n="Build safe change">Build safe change</span></li>
-<li data-workflow-step="4"><b>04</b><span data-i18n="Live test behavior">Live test behavior</span></li>
-<li data-workflow-step="5"><b>05</b><span data-i18n="Document result">Document result</span></li>
-</ol>
-</div>
-</div>
-<div role="group" aria-label="Product engineering focus areas" class="workflow-accordion">
-<details class="workflow-tab is-current" data-step="1" open="">
-<summary><span>01</span><strong data-i18n="GitHub ticket">GitHub ticket</strong></summary>
-<div class="workflow-tab-body">
-<p><b data-i18n="What it is:">What it is:</b><span data-i18n="The ticket is the source of the product problem: expected behavior, current behavior, user impact, and the constraints around the fix.">The ticket is the source of the product problem: expected behavior, current behavior, user impact, and the constraints around the fix.</span></p>
-<p><b data-i18n="How I use it:">How I use it:</b><span data-i18n="I slow the issue down before touching the build. I look for what needs to change, what could break, and what “done” should look like in the product.">I slow the issue down before touching the build. I look for what needs to change, what could break, and what “done” should look like in the product.</span></p>
-<p><b data-i18n="Why it matters:">Why it matters:</b><span data-i18n="The solution starts with the actual problem instead of guessing from the interface alone.">The solution starts with the actual problem instead of guessing from the interface alone.</span></p>
-</div>
-</details>
-<details class="workflow-tab" data-step="2">
-<summary><span>02</span><strong data-i18n="Claude reasoning">Claude reasoning</strong></summary>
-<div class="workflow-tab-body">
-<p><b data-i18n="What it is:">What it is:</b><span data-i18n="Claude is a reasoning and build partner that helps compare code paths, possible causes, edge cases, and implementation options.">Claude is a reasoning and build partner that helps compare code paths, possible causes, edge cases, and implementation options.</span></p>
-<p><b data-i18n="How I use it:">How I use it:</b><span data-i18n="I use it like a senior pair-programming assistant: ask better questions, test assumptions, compare possible fixes, and avoid overbuilding the solution.">I use it like a senior pair-programming assistant: ask better questions, test assumptions, compare possible fixes, and avoid overbuilding the solution.</span></p>
-<p><b data-i18n="Why it matters:">Why it matters:</b><span data-i18n="AI helps me move faster, but the work stays connected to the ticket, the user need, and the product behavior I need to prove.">AI helps me move faster, but the work stays connected to the ticket, the user need, and the product behavior I need to prove.</span></p>
-</div>
-</details>
-<details class="workflow-tab" data-step="3">
-<summary><span>03</span><strong data-i18n="Build the fix">Build the fix</strong></summary>
-<div class="workflow-tab-body">
-<p><b data-i18n="What it is:">What it is:</b><span data-i18n="The build step turns the reasoning into a working change: UI behavior, product logic, layout adjustment, or bug fix.">The build step turns the reasoning into a working change: UI behavior, product logic, layout adjustment, or bug fix.</span></p>
-<p><b data-i18n="How I use it:">How I use it:</b><span data-i18n="I aim for the smallest safe change first. The goal is not to complicate the code — it is to make the product behave correctly.">I aim for the smallest safe change first. The goal is not to complicate the code — it is to make the product behave correctly.</span></p>
-<p><b data-i18n="Why it matters:">Why it matters:</b><span data-i18n="Smaller changes are easier to review, easier to test, and easier to explain to the people depending on the product.">Smaller changes are easier to review, easier to test, and easier to explain to the people depending on the product.</span></p>
-</div>
-</details>
-<details class="workflow-tab" data-step="4">
-<summary><span>04</span><strong data-i18n="Live test">Live test</strong></summary>
-<div class="workflow-tab-body">
-<p><b data-i18n="What it is:">What it is:</b><span data-i18n="Live testing checks the change inside the actual product flow instead of only trusting the code, the mockup, or the AI suggestion.">Live testing checks the change inside the actual product flow instead of only trusting the code, the mockup, or the AI suggestion.</span></p>
-<p><b data-i18n="How I use it:">How I use it:</b><span data-i18n="I test the before-and-after behavior, make sure the expected result happens, and watch for anything that feels confusing or broken for the user.">I test the before-and-after behavior, make sure the expected result happens, and watch for anything that feels confusing or broken for the user.</span></p>
-<p><b data-i18n="Why it matters:">Why it matters:</b><span data-i18n="The work becomes proof-based: ticket → build → observed behavior.">The work becomes proof-based: ticket → build → observed behavior.</span></p>
-</div>
-</details>
-<details class="workflow-tab" data-step="5">
-<summary><span>05</span><strong data-i18n="Document result">Document result</strong></summary>
-<div class="workflow-tab-body">
-<p><b data-i18n="What it is:">What it is:</b><span data-i18n="Documentation explains what changed, why it changed, how it was tested, and what someone else should know when reviewing the work.">Documentation explains what changed, why it changed, how it was tested, and what someone else should know when reviewing the work.</span></p>
-<p><b data-i18n="How I use it:">How I use it:</b><span data-i18n="I capture the important decisions, test notes, and product behavior so the solution is easier to review, revisit, and build on later.">I capture the important decisions, test notes, and product behavior so the solution is easier to review, revisit, and build on later.</span></p>
-<p><b data-i18n="Why it matters:">Why it matters:</b><span data-i18n="Clear documentation turns a fix into shared understanding — and that is where design judgment supports engineering work.">Clear documentation turns a fix into shared understanding — and that is where design judgment supports engineering work.</span></p>
-</div>
-</details>
-</div>
-</div>
-</section>
-<section aria-labelledby="selected-work-title" class="section work-section" id="work" tabindex="-1">
-<div class="section-head compact" data-reveal="">
+<section aria-labelledby="selected-work-title" class="section home-work" id="work" tabindex="-1">
+<div class="section-head compact">
 <p class="eyebrow" data-i18n="Selected work">Selected work</p>
-<h2 id="selected-work-title">Two live apps, two design projects.</h2>
-<p>The apps lead: designed, built, and tested live. Brand and web work follows.</p>
+<h2 id="selected-work-title" data-i18n="Two live apps, two design projects.">Two live apps, two design projects.</h2>
+<p data-i18n="The apps lead: designed, built, and tested live. Brand and web work follows.">The apps lead: designed, built, and tested live. Brand and web work follows.</p>
 </div>
-<div role="group" aria-label="Project filters" class="filter-row" data-reveal="">
-<button class="filter active" data-filter="all" data-i18n="All" type="button">All</button>
-<button class="filter" data-filter="product" data-i18n="Product" type="button">Product</button>
-<button class="filter" data-filter="brand" data-i18n="Brand" type="button">Brand</button>
-<button class="filter" data-filter="web" data-i18n="Web" type="button">Web</button>
-</div>
-<div role="group" aria-label="Selected projects" class="work-grid">
-<article class="project-card" data-category="product" data-modal="twoday" data-reveal="">
-<a class="project-visual has-image visual-twoday" href="https://adoblake.github.io/2DAY-APP/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="01 — Try live 2DAY app" aria-label="01 — Try live 2DAY app">
-<span aria-hidden="true" class="project-number">01</span>
-<img alt="2DAY Apps actual home layout preview" loading="lazy" src="assets/2day/2day-home-v12-1.png"/>
-</a>
-<div class="project-info">
-<p>Design Engineering · Built and tested live</p>
-<h3>2DAY Apps Journey</h3>
-<span data-i18n="Meal planning, daily follow-through, and editable calendar links — with a clear Home/Day flow and the latest Rising Bars identity.">Meal planning, daily follow-through, and editable calendar links — with a clear Home/Day flow and the latest Rising Bars identity.</span>
-<div class="card-actions">
-<a class="text-button" data-i18n="Try live 2DAY app" href="https://adoblake.github.io/2DAY-APP/" rel="noopener noreferrer" target="_blank">Try live 2DAY app</a>
-<button class="text-button" data-i18n="View case study" data-modal-open="twoday" type="button">View case study</button>
-</div>
-</div>
-</article>
-<article class="project-card" data-category="product" data-modal="bucketlist" data-reveal="">
-<a class="project-visual has-image visual-bucketlist" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="02 — Try Bucketlist" aria-label="02 — Try Bucketlist">
-<span aria-hidden="true" class="project-number">02</span>
-<img alt="Bucketlist game-plan screen showing the next basketball run at Encanto Park" loading="lazy" src="assets/bucketlist/game-plan-dark.png"/>
-</a>
-<div class="project-info">
-<p data-i18n="Product Engineering · Basketball Community">Product Engineering · Basketball Community</p>
-<h3>Bucketlist</h3>
-<span data-i18n="Find an Arizona court, join a scheduled game, and coordinate your next run — from game plan to team chat.">Find an Arizona court, join a scheduled game, and coordinate your next run — from game plan to team chat.</span>
-<div class="card-actions">
-<a class="text-button" data-i18n="Try BUCKETLIST" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try BUCKETLIST</a>
-<button class="text-button" data-i18n="View case study" data-modal-open="bucketlist" type="button">View case study</button>
-</div>
-</div>
-</article>
-<article class="project-card" data-category="web" data-modal="phalinx" data-reveal="">
-<div class="project-visual visual-phalinx" data-modal-open="phalinx">
-<span aria-hidden="true" class="project-number">03</span>
-<div aria-hidden="true" class="phalinx-mini">
-<div class="phalinx-preview-nav"><strong>phalinx</strong><i>Start a Conversation</i></div>
-<p class="phalinx-preview-headline">Good design gets attention. <span>Great design moves business forward.</span></p>
-<div class="phalinx-preview-tiers"><i><b>01</b>Brand</i><i><b>02</b>Website</i><i><b>03</b>Brand + Web</i></div>
-</div>
-</div>
-<div class="project-info">
-<p data-i18n="Web Strategy · Brand + Web Studio">Web Strategy · Brand + Web Studio</p>
-<h3>Phalinx</h3>
-<span data-i18n="A studio site that answers what a project includes, what it costs, and how to start, before the first call.">A studio site that answers what a project includes, what it costs, and how to start, before the first call.</span>
-<div class="card-actions">
-<button class="text-button" data-i18n="Open project" data-modal-open="phalinx" type="button">Open project</button>
-<a class="text-button" data-i18n="Visit Phalinx" href="https://phalinx.space/" rel="noopener noreferrer" target="_blank">Visit Phalinx</a>
-</div>
-</div>
-</article>
-<article class="project-card" data-category="brand" data-modal="neighbors" data-reveal="">
-<button data-i18n-aria-label="04 — View Neighbors Bar image" aria-label="04 — View Neighbors Bar image" class="project-visual has-image visual-neighbor" data-caption="Neighbors Bar — custom wordmark exploration" data-image="assets/neighbors/neighbors-wordmark.png" type="button">
-<span aria-hidden="true" class="project-number">04</span>
-<div aria-hidden="true" class="neighbor-preview">
-<img alt="" class="neighbor-wordmark" loading="lazy" src="assets/neighbors/neighbors-wordmark.png"/>
-<div class="neighbor-preview-strip">
-<img alt="" loading="lazy" src="assets/neighbors/neighbors-wall-close.jpg"/>
-<img alt="" loading="lazy" src="assets/neighbors/neighbors-building.jpg"/>
-</div>
-</div>
-</button>
-<div class="project-info">
-<p data-i18n="Brand Identity · Environmental Graphics">Brand Identity · Environmental Graphics</p>
-<h3>Neighbors Bar</h3>
-<span data-i18n="A neighborhood bar identity carried from logo exploration into mural and signage use.">A neighborhood bar identity carried from logo exploration into mural and signage use.</span>
-<div class="card-actions">
-<button class="text-button" data-i18n="Open project" data-modal-open="neighbors" type="button">Open project</button>
-<a class="text-button" data-i18n="Live site" href="https://neighborsgso.com/" rel="noreferrer" target="_blank">Live site</a>
-</div>
-</div>
-</article>
-</div>
+<ol class="work-tiles">
+<li><a class="work-tile" href="2day.html"><span aria-hidden="true" class="tile-media tile-2day tile-phones"><img alt="" src="assets/2day/2day-home-v12-1.webp"/><img alt="" src="assets/2day/2day-current-day.webp"/></span><span class="tile-meta"><strong><b aria-hidden="true">01</b> 2DAY</strong><span data-i18n="Design Engineering · Built and tested live">Design Engineering · Built and tested live</span></span></a></li>
+<li><a class="work-tile" href="bucketlist.html"><span aria-hidden="true" class="tile-media tile-bucketlist tile-phones"><img alt="" src="assets/bucketlist/game-plan-dark.webp"/><img alt="" src="assets/bucketlist/phoenix-courts.webp"/></span><span class="tile-meta"><strong><b aria-hidden="true">02</b> Bucketlist</strong><span data-i18n="Design Engineering · Basketball Community">Design Engineering · Basketball Community</span></span></a></li>
+<li><a class="work-tile" href="phalinx.html"><span aria-hidden="true" class="tile-media tile-phalinx tile-screen"><img alt="" loading="lazy" src="assets/phalinx/phalinx-card.webp"/></span><span class="tile-meta"><strong><b aria-hidden="true">03</b> Phalinx</strong><span data-i18n="Web Strategy · Brand + Web Studio">Web Strategy · Brand + Web Studio</span></span></a></li>
+<li><a class="work-tile" href="neighbors-bar.html"><span aria-hidden="true" class="tile-media tile-neighbors tile-mark"><img alt="" loading="lazy" src="assets/neighbors/neighbors-wordmark.webp"/></span><span class="tile-meta"><strong><b aria-hidden="true">04</b> Neighbors Bar</strong><span data-i18n="Brand Identity · Environmental Graphics">Brand Identity · Environmental Graphics</span></span></a></li>
+</ol>
 </section>
-<section aria-labelledby="twoday-title" class="section product-section split-case app-case" id="twoday-case">
-<div class="case-copy" data-reveal="">
-<p class="eyebrow" data-i18n="Featured case / Product Engineering">Featured case / Product Engineering</p>
-<h2 data-i18n="2DAY shows the shift from design thinking to product engineering." id="twoday-title">2DAY shows the shift from design thinking to product engineering.</h2>
-<p data-i18n="2DAY is still a product build journey, but the focus now sits closer to product engineering: translate the user goal, shape the logic, use AI assistance to accelerate the build, test the working version, and keep the interface simple enough that the next action is obvious.">2DAY is still a product build journey, but the focus now sits closer to product engineering: translate the user goal, shape the logic, use AI assistance to accelerate the build, test the working version, and keep the interface simple enough that the next action is obvious.</p>
-<p class="case-facts"><strong>Role:</strong> Design, front-end build, and live testing. <strong>Status:</strong> Live on GitHub Pages. <strong>Source:</strong> <a href="https://github.com/adoblake/2DAY-APP" target="_blank" rel="noopener">GitHub repo</a>.</p>
-<!-- TODO: add "Key decision" (what you chose, what you rejected, why) and "Result" (a real number or what you would measure next) -->
-<div class="case-actions">
-<a class="button button-dark" data-i18n="Try live 2DAY app" href="https://adoblake.github.io/2DAY-APP/" rel="noopener noreferrer" target="_blank">Try live 2DAY app</a>
-<button class="button button-ghost" data-i18n="View case study" data-modal-open="twoday" type="button">View case study</button>
-<button class="button button-ghost" data-inquiry-open="" type="button">Get in touch</button>
-</div>
-</div>
-<div class="app-showcase" data-reveal="">
-<a class="app-proof" href="https://adoblake.github.io/2DAY-APP/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="Try live 2DAY app" aria-label="Try live 2DAY app">
-<img alt="Current 2DAY Home screen with Rising Bars branding, maintenance goal, journey progress, and current focus" loading="lazy" src="assets/2day/2day-home-v12-1.png"/>
-</a>
-<div class="app-proof-notes">
-<p class="eyebrow" data-i18n="Actual app layout">Actual app layout</p>
-<h3 data-i18n="One screen. One build path. Test what matters.">One screen. One build path. Test what matters.</h3>
-<ul>
-<li data-i18n="Goal-based meal plans support maintenance, weight loss, and muscle gain">Goal-based meal plans support maintenance, weight loss, and muscle gain</li>
-<li data-i18n="Revise the plan without losing journey progress">Revise the plan without losing journey progress</li>
-<li data-i18n="Google and Outlook links open editable calendar events">Google and Outlook links open editable calendar events</li>
-<li data-i18n="Home and Day keep daily actions clear; Share / QR helps pass the app along">Home and Day keep daily actions clear; Share / QR helps pass the app along</li>
-</ul>
-</div>
-</div>
-</section>
-<section aria-labelledby="bucketlist-title" class="section product-section split-case app-case" id="bucketlist-case">
-<div class="case-copy" data-reveal="">
-<p class="eyebrow" data-i18n="Product engineering / Bucketlist">Product engineering / Bucketlist</p>
-<h2 data-i18n="From finding a court to getting a game together." id="bucketlist-title">From finding a court to getting a game together.</h2>
-<p data-i18n="Bucketlist brings court discovery, scheduled games, and team coordination into one clear mobile journey. Find a place to play, see the next run, and keep the path from planning to playing easy to follow.">Bucketlist brings court discovery, scheduled games, and team coordination into one clear mobile journey. Find a place to play, see the next run, and keep the path from planning to playing easy to follow.</p>
-<p class="case-facts"><strong>Role:</strong> Design, front-end build, and live testing. <strong>Status:</strong> Working prototype; games and stats are browser-local, shared chat uses authenticated accounts. <strong>Source:</strong> <a href="https://github.com/adoblake/bucketlist" target="_blank" rel="noopener">GitHub repo</a>.</p>
-<!-- TODO: add "Key decision" and "Result" -->
-<div class="case-actions">
-<a class="button button-dark" data-i18n="Try BUCKETLIST" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer">Try BUCKETLIST</a>
-<button class="button button-ghost" data-i18n="View case study" data-modal-open="bucketlist" type="button">View case study</button>
-<button class="button button-ghost" data-inquiry-open="" type="button">Get in touch</button>
-</div>
-</div>
-<div class="app-showcase" data-reveal="">
-<a class="app-proof" href="https://adoblake.github.io/bucketlist/" target="_blank" rel="noopener noreferrer" data-i18n-aria-label="Try BUCKETLIST" aria-label="Try BUCKETLIST">
-<img alt="Bucketlist game-plan home with the next basketball run and demonstration progress" loading="lazy" src="assets/bucketlist/game-plan-dark.png"/>
-</a>
-<div class="app-proof-notes">
-<p class="eyebrow" data-i18n="Actual app layout">Actual app layout</p>
-<h3 data-i18n="Find your court. Plan your next run.">Find your court. Plan your next run.</h3>
-<ul>
-<li data-i18n="Game-plan home brings the next run and personal progress together">Game-plan home brings the next run and personal progress together</li>
-<li data-i18n="Courts, Games, Chat, and Stats keep the main paths direct">Courts, Games, Chat, and Stats keep the main paths direct</li>
-<li data-i18n="Shared groups and chat support team coordination">Shared groups and chat support team coordination</li>
-<li data-i18n="Games and stats are browser-local prototypes; shared chat uses authenticated accounts">Games and stats are browser-local prototypes; shared chat uses authenticated accounts</li>
-</ul>
-</div>
-</div>
-</section>
-<section aria-labelledby="phalinx-title" class="section simple-case" id="phalinx-case">
-<div class="section-head compact" data-reveal="">
-<p class="eyebrow" data-i18n="Brand + web studio / Phalinx">Brand + web studio / Phalinx</p>
-<h2 data-i18n="Phalinx makes a design studio easy to understand, price, and hire." id="phalinx-title">Phalinx makes a design studio easy to understand, price, and hire.</h2>
-<p data-i18n="Phalinx is a brand identity and website studio for small, growing businesses. The site has one job: help an owner see what they need, what it costs, and how to start, without a sales call.">Phalinx is a brand identity and website studio for small, growing businesses. The site has one job: help an owner see what they need, what it costs, and how to start, without a sales call.</p>
-</div>
-<div class="bento-grid" data-reveal="">
-<article><span data-i18n="What it’s for">What it’s for</span><h3 data-i18n="A clear starting point">A clear starting point</h3><p data-i18n="Owners choose a brand, a website, or both built as one system, and can start with one piece and add the next later.">Owners choose a brand, a website, or both built as one system, and can start with one piece and add the next later.</p><button class="text-button" data-i18n="Open case" data-modal-open="phalinx" type="button">Open case</button></article>
-<article><span data-i18n="What it can do">What it can do</span><h3 data-i18n="Price, plan, and inquire">Price, plan, and inquire</h3><p data-i18n="Compare three fixed-scope packages, preview a 50 / 25 / 25 milestone split for any of them, and send a scoped inquiry with budget, timing, and payment preference.">Compare three fixed-scope packages, preview a 50 / 25 / 25 milestone split for any of them, and send a scoped inquiry with budget, timing, and payment preference.</p><a class="text-button" data-i18n="See the pricing" href="https://phalinx.space/#packages" rel="noopener noreferrer" target="_blank">See the pricing</a></article>
-<article><span data-i18n="How it was built">How it was built</span><h3 data-i18n="Offer first, then design">Offer first, then design</h3><p data-i18n="Scope, pricing, and process were defined before any layout. Each section then answers the next buyer question in order, and concept work is labeled fictional so trust is earned, not implied.">Scope, pricing, and process were defined before any layout. Each section then answers the next buyer question in order, and concept work is labeled fictional so trust is earned, not implied.</p><a class="text-button" data-i18n="Visit Phalinx" href="https://phalinx.space/" rel="noopener noreferrer" target="_blank">Visit Phalinx</a></article>
-</div>
-</section>
-<section aria-labelledby="neighbors-title" class="section simple-case" id="neighbors-case">
-<div class="section-head compact" data-reveal="">
-<p class="eyebrow" data-i18n="Brand identity / Neighbors Bar">Brand identity / Neighbors Bar</p>
-<h2 data-i18n="A neighborhood bar identity with sign-painter punch." id="neighbors-title">A neighborhood bar identity with sign-painter punch.</h2>
-<p data-i18n="Warm, loud, approachable, and built to work from a tiny bottle label to a huge painted wall.">Warm, loud, approachable, and built to work from a tiny bottle label to a huge painted wall.</p>
-</div>
-<div class="feature-panel" data-reveal="">
-<button data-caption="Neighbors wall mark — corrected orientation" data-image="assets/neighbors/neighbors-wall-close.jpg"><img alt="Neighbors wall mark on pink brick" loading="lazy" src="assets/neighbors/neighbors-wall-close.jpg"/></button>
-<div>
-<p class="eyebrow" data-i18n="Identity examples">Identity examples</p>
-<h3 data-i18n="Compressed into one clean proof line.">Compressed into one clean proof line.</h3>
-<p data-i18n="Open the project to see logo marks, mood boards, signage, mural proof, and environmental applications.">Open the project to see logo marks, mood boards, signage, mural proof, and environmental applications.</p>
-<button class="button button-dark" data-i18n="More examples" data-modal-open="neighbors" type="button">More examples</button>
-</div>
-</div>
-</section>
-
-<section aria-labelledby="method-title" class="section method-section" id="method">
-<div class="section-head compact" data-reveal="">
-<p class="eyebrow" data-i18n="Method">Method</p>
-<h2 data-i18n="The build process is simple on purpose." id="method-title">The build process is simple on purpose.</h2>
-<p data-i18n="Start with the ticket, sketch the user journey, use Claude to explore solutions, build the smallest useful change, and test it live. Design gives the work direction; engineering makes it real.">Start with the ticket, sketch the user journey, use Claude to explore solutions, build the smallest useful change, and test it live. Design gives the work direction; engineering makes it real.</p>
-</div>
-<div class="method-list" data-reveal="">
-<article><span>01</span><h3 data-i18n="Read the ticket">Read the ticket</h3><p data-i18n="Understand the issue, expected behavior, user impact, and where the change lives.">Understand the issue, expected behavior, user impact, and where the change lives.</p></article>
-<article><span>02</span><h3 data-i18n="Map the solve">Map the solve</h3><p data-i18n="Sketch flows and possibilities, then use Claude and product logic to choose the clearest solution before changing the product.">Sketch flows and possibilities, then use Claude and product logic to choose the clearest solution before changing the product.</p></article>
-<article><span>03</span><h3 data-i18n="Build + test">Build + test</h3><p data-i18n="Implement the solution, test it live, and check whether the user path still makes sense.">Implement the solution, test it live, and check whether the user path still makes sense.</p></article>
-<article><span>04</span><h3 data-i18n="Document the proof">Document the proof</h3><p data-i18n="Keep the reasoning clear enough for GitHub, teammates, and future iterations.">Keep the reasoning clear enough for GitHub, teammates, and future iterations.</p></article>
+<section aria-labelledby="maker-title" class="section maker">
+<img alt="Portrait of Adonnis Blake" loading="lazy" src="assets/profile/adonnis-portrait.webp"/>
+<div class="maker-copy">
+<p class="eyebrow" data-i18n="About">About</p>
+<h2 data-i18n="A design engineer with a concept-art brain and a designer’s eye." id="maker-title">A design engineer with a concept-art brain and a designer’s eye.</h2>
+<p data-i18n="I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.">I’m Adonnis Blake, a design engineer with a concept art and UI/UX background. I ship working front-end, design the flows behind it, and test every change in the live product. I use Claude to move faster on reasoning and edge cases; the decisions and the code review are mine.</p>
+<div class="maker-actions"><a class="button button-dark" data-i18n="More about me" href="about.html">More about me</a> <a class="button button-ghost" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé (PDF)">Résumé (PDF)</a> <a class="button button-ghost" href="https://github.com/adoblake" target="_blank" rel="noopener">GitHub</a></div>
 </div>
 </section>
 <section aria-labelledby="contact-title" class="section contact-section" id="contact">
 <div class="contact-card" data-reveal="">
 <p class="eyebrow" data-i18n="Contact">Contact</p>
-<h2 id="contact-title">Hiring for a design engineer?</h2>
-<p>Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.</p>
+<h2 id="contact-title" data-i18n="Hiring for a design engineer?">Hiring for a design engineer?</h2>
+<p data-i18n="Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.">Here’s my résumé and the fastest way to reach me. I’m happy to walk through any project, the decisions behind it, and how I tested it.</p>
 <div class="contact-actions">
-<a class="button button-paper" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+<a class="button button-paper" href="assets/resume/adonnis-blake-resume.pdf" target="_blank" rel="noopener" data-i18n="Résumé (PDF)">Résumé (PDF)</a>
 <a class="button button-outline-paper" data-i18n="Email directly" href="mailto:adoblake@gmail.com">Email directly</a>
 </div>
 </div>
 </section>
 </main>
+<aside aria-label="Quick contact" class="contact-dock" data-i18n-aria-label="Quick contact">
+<button class="dock-pill dock-email" data-copy-email="adoblake@gmail.com" type="button"><span class="dock-hint" data-i18n="Copy">Copy</span> adoblake@gmail.com</button>
+<p class="dock-pill dock-clock"><span data-i18n="Phoenix">Phoenix</span> <time data-phoenix-time="">&nbsp;</time></p>
+<span aria-live="polite" class="sr-only" data-dock-status=""></span>
+</aside>
 <footer class="site-footer">
 <span>© 2026 Adonnis Blake</span>
 <span data-i18n="Built through active iteration with product engineering, AI assistance, UI/UX, and code.">Built through active iteration with product engineering, AI assistance, UI/UX, and code.</span>
 </footer>
-<div aria-hidden="true" aria-labelledby="projectModalTitle" aria-modal="true" class="modal" hidden inert id="projectModal" role="dialog">
-<div class="modal-backdrop" data-modal-close=""></div>
-<article class="modal-panel" role="document">
-<button class="modal-close" data-i18n="Close" data-modal-close="" type="button">Close</button>
-<p class="eyebrow" id="projectModalKicker"></p>
-<h2 id="projectModalTitle"></h2>
-<p id="projectModalIntro"></p>
-<div class="modal-meta" id="projectModalMeta"></div>
-<div class="modal-body" id="projectModalBody"></div>
-<div class="examples-shell" id="modalExamplesShell">
-<div class="examples-line">
-<div><p class="eyebrow" data-i18n="Visual examples">Visual examples</p><p data-i18n="Open the examples only when you want the full proof board." id="projectModalExamplesNote">Open the examples only when you want the full proof board.</p></div>
-<button aria-expanded="false" class="button button-dark" data-i18n="More" aria-controls="projectModalExamples" id="modalExamplesToggle" type="button">More</button>
-</div>
-<div aria-hidden="true" class="examples-panel" id="projectModalExamples"></div>
-</div>
-<div class="modal-actions" id="projectModalActions"></div>
-</article>
-</div>
-<div aria-hidden="true" aria-labelledby="imageModalCaption" aria-modal="true" class="modal image-modal" hidden inert id="imageModal" role="dialog">
-<div class="modal-backdrop" data-image-close=""></div>
-<figure class="image-panel">
-<button class="modal-close" data-i18n="Close" data-image-close="" type="button">Close</button>
-<img alt="" id="imageModalImg">
-<figcaption id="imageModalCaption"></figcaption>
-</figure>
-</div>
-<div aria-hidden="true" aria-labelledby="inquiryTitle" aria-modal="true" class="modal inquiry-modal" hidden inert id="inquiryModal" role="dialog">
-<div class="modal-backdrop" data-inquiry-close=""></div>
-<article class="modal-panel inquiry-panel" role="document">
-<button class="modal-close" data-i18n="Close" data-inquiry-close="" type="button">Close</button>
-<p class="eyebrow" data-i18n="Start a project">Start a project</p>
-<h2 data-i18n="Send the basics." id="inquiryTitle">Send the basics.</h2>
-<p data-i18n="Nothing overcomplicated. Tell me what you’re building, what kind of help you need, and where the project stands.">Nothing overcomplicated. Tell me what you’re building, what kind of help you need, and where the project stands.</p>
-<form class="inquiry-form" id="inquiryForm">
-<label><span data-i18n="Name">Name</span><input data-i18n-placeholder="Your name" autocomplete="name" name="name" placeholder="Your name" required="" type="text"/></label>
-<label><span data-i18n="Email">Email</span><input data-i18n-placeholder="you@email.com" autocomplete="email" name="email" placeholder="you@email.com" required="" type="email"/></label>
-<label><span data-i18n="Project type">Project type</span><select name="type"><option>Full-time design engineer role</option><option>Contract / freelance</option><option>Product engineering / UI UX</option><option>Brand identity</option><option>Website / landing page</option><option>Creative direction / brand system</option><option>Not sure yet</option></select></label>
-<label><span data-i18n="Timeline">Timeline</span><select name="timeline"><option>Just exploring</option><option>This month</option><option>1–3 months</option><option>3+ months</option></select></label>
-<label><span data-i18n="Budget / scope">Budget / scope</span><select name="budget"><option>Small focused pass</option><option>Medium project</option><option>Large / ongoing build</option><option>Need help scoping</option></select></label>
-<label class="full"><span data-i18n="Message">Message</span><textarea data-i18n-placeholder="What are you trying to make? What should people understand?" name="message" placeholder="What are you trying to make? What should people understand?" required="" rows="5"></textarea></label>
-<button class="button button-dark full" data-i18n="Prepare email" type="submit">Prepare email</button>
-</form>
-</article>
-</div>
-<script src="i18n.js?v=c0856e7f4c"></script><script src="script.js?v=4e777afbd8"></script><script src="scroll-story.js?v=0416132216" defer></script>
+<script src="i18n.js?v=71fb5e4a78"></script><script src="script.js?v=c2fe95897c"></script>
 </body>
 </html>

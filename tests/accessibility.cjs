@@ -20,7 +20,9 @@ const tags = ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'
     if (process.env.A11Y_RESULTS) fs.writeFileSync(process.env.A11Y_RESULTS, JSON.stringify(results,null,2));
     assert.deepEqual(result.violations.map(v => `${v.id}: ${v.nodes.map(n=>n.target.join(' ')).join(', ')}`), [], name);
   };
-  for (const route of ['index.html','about.html']) {
+  const projectPages = ['2day.html','bucketlist.html','phalinx.html','neighbors-bar.html'];
+  const skipTarget = {'index.html':'work','about.html':'story'};
+  for (const route of ['index.html','about.html',...projectPages]) {
     await page.goto(`${base}/${route}`);
     for (const width of [1440,320]) {
       await page.setViewportSize({width,height:1000});
@@ -37,7 +39,7 @@ const tags = ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'
     await page.keyboard.press('Tab');
     assert.equal(await page.locator(':focus').getAttribute('class'), 'skip');
     await page.keyboard.press('Enter');
-    assert.equal(await page.locator(':focus').getAttribute('id'), route==='index.html'?'work':'story');
+    assert.equal(await page.locator(':focus').getAttribute('id'), skipTarget[route] || 'project');
     await page.setViewportSize({width:390,height:844});
     await page.locator('.menu-button').click();
     await scan(`${route}/open-mobile-menu`);
@@ -45,11 +47,9 @@ const tags = ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'
     assert(await page.locator('#mobileNav').evaluate(e=>e.hidden));
     assert(await page.locator('.menu-button').evaluate(e=>e===document.activeElement));
     await page.setViewportSize({width:1440,height:1000});
-    const dialogs = route==='index.html' ? [
-      ['[data-modal-open="twoday"]','#projectModal'], ['[data-image]','#imageModal'],
-      ['[data-inquiry-open]','#inquiryModal']
-    ] : [['[data-inquiry-open]','#inquiryModal']];
+    const dialogs = [['[data-inquiry-open]','#inquiryModal']];
     for (const [trigger,id] of dialogs) {
+      if (await page.locator(id).count() === 0) continue;
       if (await page.locator(trigger).count() === 0) {
         // No control opens this dialog on this page: it must stay hidden and out of the focus order.
         assert(await page.locator(id).evaluate(e=>e.hidden&&e.inert), `Unreachable dialog ${id} must stay hidden and inert`);
@@ -77,8 +77,17 @@ const tags = ['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa','best-practice'
       assert(!await page.locator('main').evaluate(e=>e.inert));
     }
   }
+  // Home lists the four project pages in order; each page leads to the next, looping back to 2DAY.
+  await page.goto(`${base}/index.html`);
+  assert.deepEqual(await page.locator('.work-tiles a').evaluateAll(links => links.map(a => a.getAttribute('href'))), projectPages, 'Home project order');
+  for (const [i, route] of projectPages.entries()) {
+    await page.goto(`${base}/${route}`);
+    assert.equal(await page.locator('.next-link').getAttribute('href'), projectPages[(i + 1) % projectPages.length], `Next project from ${route}`);
+  }
+  await page.goto(`${base}/phalinx.html`);
+  assert.equal(await page.locator('.project-facts a').first().getAttribute('href'), 'https://phalinx.space/', 'Phalinx live link');
   assert.deepEqual(errors,[]);
   if (process.env.A11Y_RESULTS) fs.writeFileSync(process.env.A11Y_RESULTS, JSON.stringify(results,null,2));
-  console.log(`PASS: ${results.length} axe states; both pages, 320/1440px, both themes, five languages, skip links, menus, all dialogs, focus/keyboard isolation, and form validation. No automated violations.`);
+  console.log(`PASS: ${results.length} axe states; Home, About and four project pages, 320/1440px, both themes, five languages, skip links, menus, the inquiry dialog, focus/keyboard isolation, and form validation. No automated violations.`);
   await browser.close();
 })().catch(error => {console.error(error);process.exit(1);});
