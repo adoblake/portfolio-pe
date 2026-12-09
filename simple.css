@@ -8,11 +8,21 @@
   margin: 0 auto;
   padding: clamp(136px, 17vh, 200px) 0 0;
 }
+/* The headline is a full sentence: two balanced lines on wide screens, breaking after
+   "solutions"; three on phones, still larger than the "Selected work" heading. */
 .home-intro h1 {
-  max-width: 12ch;
+  max-width: 16ch;
   margin: 16px 0 0;
-  font-size: var(--type-hero);
+  font-size: clamp(44px, 9.2vw, 158px);
+  text-wrap: balance;
 }
+@media (max-width: 780px) {
+  .home-intro h1 { font-size: clamp(44px, 13.5vw, 80px); }
+}
+/* Chinese and Japanese break only at the zero-width spaces in their translations
+   (phrase boundaries), not mid-word. */
+.home-intro h1:lang(zh),
+.home-intro h1:lang(ja) { word-break: keep-all; overflow-wrap: anywhere; }
 /* The Work link and skip link land with the "Selected work" rule just under the header:
    space above the section is margin (not padding), and no extra scroll margin. */
 .home-work { margin-top: clamp(56px, 7vw, 104px); padding-top: 0; scroll-margin-top: 0; }
