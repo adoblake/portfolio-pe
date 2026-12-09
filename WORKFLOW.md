@@ -23,7 +23,7 @@ Translation packs cover English, Spanish, French, Simplified Chinese, and Japane
 
 ## Design standard for every addition
 
-**Site structure (simple site).** Home is a short intro (eyebrow and headline, no portrait), the Selected work list, a maker block (portrait, About heading, the intro paragraph, and links to About, LinkedIn and GitHub), and Contact. Stack & practices, the ticket-to-tested-behavior workflow, and Method live on About. Each project has its own page; there are no project or image dialogs.
+**Site structure (simple site).** Home is a short intro (eyebrow and headline, no portrait), the Selected work list, a maker block (portrait, About heading, the intro paragraph, and links to About, LinkedIn and GitHub), and Contact. Stack & practices, the ticket-to-tested-behavior workflow, and Method live on About. Each project has its own page; there are no project or image dialogs. The headline (`.home-intro h1`) is a full sentence: `max-width: 16ch` with `text-wrap: balance` gives two lines on wide screens and three on phones, always larger than the Selected work heading. Chinese and Japanese translations mark phrase breaks with `\u200b` and use `word-break: keep-all`, so they never break mid-word. Recheck the breaks in all five languages when the headline changes.
 
 **Home project list.** `.work-tiles` holds one `.work-tile` per project: a 4:3 `.tile-media` frame with the project's fixed stage color (2DAY black, Bucketlist cream `#e7e2d8`, Phalinx lavender `#e4e4ec`, Neighbors Bar black), then the number and serif title on the left and the translated type on the right. Two columns, one column from 640 px down.
 
