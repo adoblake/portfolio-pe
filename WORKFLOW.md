@@ -34,7 +34,7 @@ Translation packs cover English, Spanish, French, Simplified Chinese, and Japane
 4. `.project-summary`: the case paragraph in the serif, offset to the second column.
 5. `.project-notes`: "What it does" with a numbered list (app features, or the three Phalinx cards).
 6. `.project-reflection` sections for **Key decision** (what was chosen, what was rejected, why) and **Result** (a real number, or what would be measured next), each a serif `h3` plus one paragraph. Until the facts are confirmed, a page keeps HTML TODO comments here instead. Never invent numbers. `2day.html` has both.
-7. Optional `.project-gallery` for extra screenshots (desktop sites and identity work). A note section that introduces the gallery after it gets `.gallery-intro`, which pulls that gallery up under it; Neighbors Bar uses this for **Initial Approach** and the orange mood board.
+7. Optional `.project-gallery` for extra screenshots (desktop sites and identity work). A note section that introduces the gallery after it gets `.gallery-intro`, which pulls that gallery up under it; Neighbors Bar uses this for **Initial approach** and the orange mood board.
 8. `.project-next`: the next project in the loop 2DAY → Bucketlist → Phalinx → Neighbors Bar → 2DAY, plus "All work".
 
 Every visible string uses `data-i18n` with an English key that exists in all five packs; reuse existing keys before adding new ones. Image alt text stays in English. A new project needs a page, a tile on Home, a place in the next-project loop (update the previous page's link and `tests/accessibility.cjs`), and its pictures under `assets/`.

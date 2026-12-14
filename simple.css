@@ -207,7 +207,7 @@
 .project-gallery:has(.tall) { grid-template-columns: 9fr 16fr; }
 .project-gallery .full { grid-column: 1 / -1; }
 /* .gallery-intro: a note section that introduces the gallery right after it
-   (Neighbors Bar: Initial Approach and its mood board), so the two sit together. */
+   (Neighbors Bar: Initial approach and its mood board), so the two sit together. */
 .gallery-intro + .project-gallery { margin-top: clamp(28px, 3.4vw, 48px); }
 
 .project-next {
